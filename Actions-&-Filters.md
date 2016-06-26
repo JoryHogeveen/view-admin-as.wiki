@@ -43,6 +43,8 @@ function my_vaa_meta_filter( $metakeys ) {
 }
 ```
 
+***
+
 ## view_admin_as_superior_admins
 
 `view_admin_as_superior_admins`
