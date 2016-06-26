@@ -15,6 +15,7 @@ By default it uses the following meta keys:
 * edit_%%_per_page   »   Amount of items per page in edit.php pages
 * manage%%columnshidden   »   Hidden columns in edit.php pages
 * screen_layout_%%   »   Screen layout (number of columns)
+
 The following meta keys are forbidden:
 “%%” stands for the table prefix
 
@@ -26,6 +27,7 @@ The following meta keys are forbidden:
 * first_name   »   The user’s first name
 * last_name   »   The user’s last name
 * description   »   The user’s description
+
 **Parameter 1:** array of meta keys. (format: meta_key => meta_key)
 **Return:** array of meta keys.
 
