@@ -1,7 +1,9 @@
 ## view_admin_as_role_defaults_meta
 
 `view_admin_as_role_defaults_meta`
+
 Since: 1.4
+
 Change the meta_keys to use for role defaults.
 
 By default it uses the following meta keys:
@@ -46,7 +48,9 @@ function my_vaa_meta_filter( $metakeys ) {
 ## view_admin_as_superior_admins
 
 `view_admin_as_superior_admins`
+
 Since: 1.5.2
+
 Give admins the capability to view and edit other admins
 
 Please note that a superior admin also needs to pass the check for is_super_admin() for this to work.
