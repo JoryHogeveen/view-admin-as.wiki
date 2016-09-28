@@ -1,11 +1,11 @@
 ## view_admin_as_role_defaults_meta
 
-`view_admin_as_role_defaults_meta`
-Since: 1.4
+`view_admin_as_role_defaults_meta`  
+Since: 1.4  
 Change the meta_keys to use for role defaults.
 
-By default it uses the following meta keys:
-“%%” stands for a wildcard which could be anything.
+By default it uses the following meta keys:  
+_"%%" stands for a wildcard which could be anything._
 
 * admin_color   »   The admin color
 * rich_editing   »   Enable/Disable rich editing
@@ -16,8 +16,8 @@ By default it uses the following meta keys:
 * manage%%columnshidden   »   Hidden columns in edit.php pages
 * screen_layout_%%   »   Screen layout (number of columns)
 
-The following meta keys are forbidden:
-“%%” stands for the table prefix
+The following meta keys are forbidden:  
+_"%%" stands for the table prefix_
 
 * vaa-view-admin-as   »   Meta value for this plugin
 * %%capabilities   »   The user’s capabilities
@@ -28,7 +28,7 @@ The following meta keys are forbidden:
 * last_name   »   The user’s last name
 * description   »   The user’s description
 
-**Parameter 1:** array of meta keys. (format: meta_key => meta_key)
+**Parameter 1:** array of meta keys. (format: meta_key => meta_key)  
 **Return:** array of meta keys.
 
 **Example:**
@@ -49,16 +49,14 @@ function my_vaa_meta_filter( $metakeys ) {
 
 ## view_admin_as_superior_admins
 
-`view_admin_as_superior_admins`
-
-Since: 1.5.2
-
+`view_admin_as_superior_admins`  
+Since: 1.5.2  
 Give admins the capability to view and edit other admins
 
-Please note that a superior admin also needs to pass the check for is_super_admin() for this to work.
+Please note that a superior admin also needs to pass the check for is_super_admin() for this to work.  
 [https://developer.wordpress.org/reference/functions/is_super_admin/](https://developer.wordpress.org/reference/functions/is_super_admin/)
 
-**Parameters:** none.
+**Parameters:** none.  
 **Return:** Integer or array of integers.
 
 **Example:**
