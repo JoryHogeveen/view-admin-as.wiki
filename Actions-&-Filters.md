@@ -127,8 +127,8 @@ Validate the data for a view type
 **Since: 1.5**  
 Get all capabilities (also checks for other known plugins)  
 ```
-@param  array (capabilities)  
-@return array (capabilities)  
+@param  array  $capabilities
+@return array  $capabilities
 ```
 
 ***
