@@ -91,4 +91,54 @@ function my_superior_admins() {
 Since: 1.6.2  
 Change expiration time for view meta  
 **Parameters:** integer: 86400 (one day in seconds)  
-**Return:** Integer (seconds)
+**Return:** Integer (seconds)  
+
+## view_admin_as_get_capabilities  
+
+Since: 1.5  
+Get all capabilities (also checks for other known plugins)  
+**Parameters:** array (capabilities)  
+**Return:** array (capabilities)  
+
+## _vaa_add_capabilities
+
+**INTERNAL!**  
+Since: 1.5  
+Add capabilities to the list of this plugin's capabilities  
+**Parameters:** array (capabilities)  
+**Return:** array (capabilities)  
+
+# Actions
+
+## vaa_view_admin_as_init
+Runs after the main class is initialized
+Since: 1.5
+
+## vaa_view_admin_as_modules_loaded
+Modules loaded. Hook is used for other modules related to View Admin As
+Since: 1.6.2
+
+## Admin bar
+
+* `vaa_admin_bar_menu` Add items to the VAA admin bar node
+* `vaa_admin_bar_menu_before` Add items at the beginning of the VAA admin bar node
+* `vaa_admin_bar_info_before` Add items at the beginning of the info group
+* `vaa_admin_bar_info_after` Add items at the end of the info group
+* `vaa_admin_bar_settings_before` Add items at the beginning of the settings group
+* `vaa_admin_bar_settings_after` Add items at the end of the settings group
+* `vaa_admin_bar_caps_before` Add items at the beginning of the capabilities group
+* `vaa_admin_bar_caps_after` Add items at the end of the capabilities group
+* `vaa_admin_bar_roles_before` Add items at the beginning of the roles group
+* `vaa_admin_bar_roles_after` Add items at the end of the roles group
+* `vaa_admin_bar_users_before` Add items at the beginning of the users group
+* `vaa_admin_bar_users_after` Add items at the end of the users group
+
+All actions can be used like the regular `admin_bar_menu`  
+Since: 1.5  
+**Parameters:**
+* WP_Admin_Bar `object`
+* Current root item `string`
+
+### vaa_toolbar_menu
+Add nodes to our custom toolbar menu (used like the WP Admin Bar and also activates the hooks above)  
+Since: 1.6
