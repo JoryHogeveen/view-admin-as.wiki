@@ -1,13 +1,15 @@
 # Filters
 
-## view_admin_as_role_defaults_meta
-
-`view_admin_as_role_defaults_meta`  
-Since: 1.4  
+### `view_admin_as_role_defaults_meta`  
+**Since** 1.4  
 Change the meta_keys to use for role defaults.
+```
+@param   array  $meta  Default metadata
+@return  array  $meta
+```
 
 By default it uses the following meta keys:  
-_"%%" stands for a wildcard which could be anything._
+_`%%` stands for a wildcard which could be anything._
 
 * admin_color   »   The admin color
 * rich_editing   »   Enable/Disable rich editing
@@ -19,7 +21,7 @@ _"%%" stands for a wildcard which could be anything._
 * screen_layout_%%   »   Screen layout (number of columns)
 
 The following meta keys are forbidden:  
-_"%%" stands for the table prefix_
+_`%%` stands for the table prefix_
 
 * vaa-view-admin-as   »   Meta value for this plugin
 * %%capabilities   »   The user’s capabilities
@@ -30,10 +32,7 @@ _"%%" stands for the table prefix_
 * last_name   »   The user’s last name
 * description   »   The user’s description
 
-**Parameter 1:** array of meta keys. (format: meta_key => meta_key)  
-**Return:** array of meta keys.
-
-**Example:**
+**Examples:**
 
 ```php
 add_filter( 'view_admin_as_role_defaults_meta', 'my_vaa_meta_filter' );
@@ -49,19 +48,18 @@ function my_vaa_meta_filter( $metakeys ) {
 
 ***
 
-## view_admin_as_superior_admins
-
-`view_admin_as_superior_admins`  
-Since: 1.5.2  
+### `view_admin_as_superior_admins`  
+**Since: 1.5.2**  
 Give admins the capability to view and edit other admins
+```
+@param  array
+@return array requires a returned array of user ID's
+```
 
 Please note that a superior admin also needs to pass the check for is_super_admin() for this to work.  
 [is_super_admin()](https://developer.wordpress.org/reference/functions/is_super_admin/)
 
-**Parameters:** none.  
-**Return:** Integer or array of integers.
-
-**Example:**
+**Examples:**
 ```php
 add_filter( 'view_admin_as_superior_admins', 'my_superior_admins' );
 function my_superior_admins() {
@@ -86,39 +84,46 @@ function my_superior_admins() {
 }
 ```
 
-## view_admin_as_view_expiration  
-
-Since: 1.6.2  
+### `view_admin_as_view_expiration`
+**Since: 1.6.2**  
 Change expiration time for view meta  
-**Parameters:** integer: 86400 (one day in seconds)  
-**Return:** Integer (seconds)  
+```
+@param  int  $viewExpiration  86400 (1 day in seconds)
+@return int
+```
+* You can set it to `1` to always clear everything after login
+* `0` will be overwritten!
 
-## view_admin_as_get_capabilities  
-
-Since: 1.5  
+### `view_admin_as_get_capabilities`
+**Since: 1.5**  
 Get all capabilities (also checks for other known plugins)  
-**Parameters:** array (capabilities)  
-**Return:** array (capabilities)  
+```
+@param  array (capabilities)  
+@return array (capabilities)  
+```
 
-## _vaa_add_capabilities
+### `_vaa_add_capabilities`
 
 **INTERNAL!**  
-Since: 1.5  
+**Since: 1.5**  
 Add capabilities to the list of this plugin's capabilities  
-**Parameters:** array (capabilities)  
-**Return:** array (capabilities)  
+```
+@param  array (capabilities)  
+@return array (capabilities)  
+```
 
 # Actions
 
-## vaa_view_admin_as_init
+### `vaa_view_admin_as_init`
+**Since: 1.5**  
 Runs after the main class is initialized
-Since: 1.5
 
-## vaa_view_admin_as_modules_loaded
+### `vaa_view_admin_as_modules_loaded`
+**Since: 1.6.2**  
 Modules loaded. Hook is used for other modules related to View Admin As
-Since: 1.6.2
 
-## Admin bar
+## `Admin bar`
+**Since: 1.5**  
 
 * `vaa_admin_bar_menu` Add items to the VAA admin bar node
 * `vaa_admin_bar_menu_before` Add items at the beginning of the VAA admin bar node
@@ -134,11 +139,11 @@ Since: 1.6.2
 * `vaa_admin_bar_users_after` Add items at the end of the users group
 
 All actions can be used like the regular `admin_bar_menu`  
-Since: 1.5  
-**Parameters:**
-* WP_Admin_Bar `object`
-* Current root item `string`
+```
+@param  object (WP_Admin_Bar)
+@param  string        Current root item
+```
 
 ### vaa_toolbar_menu
+**Since: 1.6**
 Add nodes to our custom toolbar menu (used like the WP Admin Bar and also activates the hooks above)  
-Since: 1.6
