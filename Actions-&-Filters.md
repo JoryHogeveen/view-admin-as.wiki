@@ -113,6 +113,16 @@ Add basic view types for automated use in JS and view data validation
 
 ***
 
+### `view_admin_as_validate_view_data_{TYPE}`
+**Since: 1.6.2**  
+Validate the data for a view type
+```
+@param  mixed  unvalidated view data
+@return mixed  validated view data
+```
+
+***
+
 ### `view_admin_as_get_capabilities`
 **Since: 1.5**  
 Get all capabilities (also checks for other known plugins)  
