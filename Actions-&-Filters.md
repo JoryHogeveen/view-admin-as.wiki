@@ -1,5 +1,7 @@
 # Filters
 
+***
+
 ### `view_admin_as_role_defaults_meta`  
 **Since** 1.4  
 Change the meta_keys to use for role defaults.
@@ -84,6 +86,8 @@ function my_superior_admins() {
 }
 ```
 
+***
+
 ### `view_admin_as_view_expiration`
 **Since: 1.6.2**  
 Change expiration time for view meta  
@@ -94,6 +98,8 @@ Change expiration time for view meta
 * You can set it to `1` to always clear everything after login
 * `0` will be overwritten!
 
+***
+
 ### `view_admin_as_get_capabilities`
 **Since: 1.5**  
 Get all capabilities (also checks for other known plugins)  
@@ -101,6 +107,8 @@ Get all capabilities (also checks for other known plugins)
 @param  array (capabilities)  
 @return array (capabilities)  
 ```
+
+***
 
 ### `_vaa_add_capabilities`
 
@@ -112,6 +120,8 @@ Add capabilities to the list of this plugin's capabilities
 @return array (capabilities)  
 ```
 
+***
+
 # Actions
 
 ### `vaa_view_admin_as_init`
@@ -122,7 +132,9 @@ Runs after the main class is initialized
 **Since: 1.6.2**  
 Modules loaded. Hook is used for other modules related to View Admin As
 
-## `Admin bar`
+***
+
+## Admin bar
 **Since: 1.5**  
 
 * `vaa_admin_bar_menu` Add items to the VAA admin bar node
@@ -144,6 +156,8 @@ All actions can be used like the regular `admin_bar_menu`
 @param  string        Current root item
 ```
 
-### vaa_toolbar_menu
-**Since: 1.6**
+***
+
+### `vaa_toolbar_menu`
+**Since: 1.6**  
 Add nodes to our custom toolbar menu (used like the WP Admin Bar and also activates the hooks above)  
