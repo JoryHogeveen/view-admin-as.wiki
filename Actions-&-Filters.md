@@ -102,7 +102,7 @@ Change expiration time for view meta
 
 ### `view_admin_as_view_types`
 **Since: 1.6.2**  
-Add basic view types for automated use in JS
+Add basic view types for automated use in JS and view data validation
 ```
 @param  array
 @return array
