@@ -139,8 +139,21 @@ Get all capabilities (also checks for other known plugins)
 **Since: 1.5**  
 Add capabilities to the list of this plugin's capabilities  
 ```
-@param  array (capabilities)  
-@return array (capabilities)  
+@param  array  $capabilities
+@return array  $capabilities
+```
+
+***
+
+### `view_admin_as_error_page_options`
+**Since: 1.6.2**  
+Add or remove options to the die handler pages
+```
+@param  array  $options {
+    @type  string  $text  The text to show
+    @type  string  $url   The link
+}
+@return array
 ```
 
 ***
