@@ -152,8 +152,8 @@ Modules loaded. Hook is used for other modules related to View Admin As
 
 All actions can be used like the regular `admin_bar_menu`  
 ```
-@param  object (WP_Admin_Bar)
-@param  string        Current root item
+@param  object  WP_Admin_Bar
+@param  string  Current root item
 ```
 
 ***
