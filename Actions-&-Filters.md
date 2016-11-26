@@ -168,6 +168,10 @@ Runs after the main class is initialized
 **Since: 1.6.2**  
 Modules loaded. Hook is used for other modules related to View Admin As
 
+### `vaa_view_admin_as_db_update`
+**Since: 1.6**
+Main update finished, hook used to update modules
+
 ***
 
 ## Admin bar
