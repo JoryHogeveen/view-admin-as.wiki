@@ -3,7 +3,7 @@
 ***
 
 ### `view_admin_as_role_defaults_meta`  
-**Since** 1.4  
+**Since 1.4**  
 Change the meta_keys to use for role defaults.
 ```
 @param   array  $meta  Default metadata
