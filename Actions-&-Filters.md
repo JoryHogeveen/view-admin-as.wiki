@@ -1,3 +1,5 @@
+# Filters
+
 ## view_admin_as_role_defaults_meta
 
 `view_admin_as_role_defaults_meta`  
@@ -54,7 +56,7 @@ Since: 1.5.2
 Give admins the capability to view and edit other admins
 
 Please note that a superior admin also needs to pass the check for is_super_admin() for this to work.  
-[https://developer.wordpress.org/reference/functions/is_super_admin/](https://developer.wordpress.org/reference/functions/is_super_admin/)
+[is_super_admin()](https://developer.wordpress.org/reference/functions/is_super_admin/)
 
 **Parameters:** none.  
 **Return:** Integer or array of integers.
@@ -83,3 +85,10 @@ function my_superior_admins() {
 	}
 }
 ```
+
+## view_admin_as_view_expiration  
+
+Since: 1.6.2  
+Change expiration time for view meta  
+**Parameters:** integer: 86400 (one day in seconds)  
+**Return:** Integer (seconds)
