@@ -14,4 +14,5 @@ This capability requires the `edit_users` capability (+ `manage_network_users` f
 `view_admin_as_role_defaults`  
 Since: 1.5.2
 
-Grant access to the role defaults module for non-admin users. This capability needs to be accompanied by `view_admin_as`
+Grant access to the role defaults module for non-admin users.  
+This capability needs to be accompanied by `view_admin_as`
