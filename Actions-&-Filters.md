@@ -100,6 +100,19 @@ Change expiration time for view meta
 
 ***
 
+### `view_admin_as_view_types`
+**Since: 1.6.2**  
+Add basic view types for automated use in JS
+```
+@param  array
+@return array
+```
+* Menu items require the class `vaa-{TYPE}-item` (through the `add_node()` meta key)
+* Menu items require the `rel` attribute for the view data to be send (string or numeric)
+* Menu items require the `href` attribute (the node needs to be an `<a>` element), I'd set it to `#`
+
+***
+
 ### `view_admin_as_get_capabilities`
 **Since: 1.5**  
 Get all capabilities (also checks for other known plugins)  
