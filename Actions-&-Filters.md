@@ -190,7 +190,7 @@ Main update finished, hook used to update modules
 * `vaa_admin_bar_users_before` Add items at the beginning of the users group
 * `vaa_admin_bar_users_after` Add items at the end of the users group
 
-All actions can be used like the regular `admin_bar_menu`  
+All actions can be used like the regular `admin_bar_menu` hook  
 ```
 @param  object  WP_Admin_Bar
 @param  string  Current root item
