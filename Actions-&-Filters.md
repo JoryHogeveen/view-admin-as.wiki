@@ -136,7 +136,7 @@ Get all capabilities (also checks for other known plugins)
 
 **INTERNAL!**  
 **Since: 1.5**  
-**Since: 1.7** Changed to view_admin_as_add_capabilities  
+**Since: 1.7** Changed to `view_admin_as_add_capabilities`  
 Add capabilities to the list of this plugin's capabilities  
 ```
 @param  array  $capabilities
