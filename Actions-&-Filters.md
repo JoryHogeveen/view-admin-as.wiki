@@ -39,9 +39,6 @@ add_filter( 'view_admin_as_role_defaults_meta', 'my_vaa_meta_filter' );
 function my_vaa_meta_filter( $metakeys ) {
 	// Adding a new meta key:
 	$metakeys['new_meta_key'] = true; // Or anything that parses to true
-	// DEPRECATED METHOD SINCE 1.6.3:
-	// $metakeys['new_meta_key'] = 'new_meta_key';
-
 	// Removing a new meta key
 	unset( $metakeys['rich_editing'] );
 	// Always return the metakeys!!
