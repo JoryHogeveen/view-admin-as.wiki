@@ -1,4 +1,4 @@
-## 1.6.2
+## [1.6.2](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.2)
 PR: [#23](https://github.com/JoryHogeveen/view-admin-as/pull/23)
 - Feature: A new view! You can now see your site as an unregistered visitor (no need to switch browsers) [#14](https://github.com/JoryHogeveen/view-admin-as/issues/14)
 - Enhancement: Reduced queries for getting the available users to **1**! *Performance improvement to the native WP function `get_users()` (with fallback if needed)* [#24](https://github.com/JoryHogeveen/view-admin-as/issues/24)
@@ -11,14 +11,14 @@ PR: [#23](https://github.com/JoryHogeveen/view-admin-as/pull/23)
 - Fix: Improve capability view handling
 - Other minor fixes
 
-## 1.6.1
+## [1.6.1](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.1)
 PR: [#20](https://github.com/JoryHogeveen/view-admin-as/pull/20)
 - Feature: Freeze locale, force your own locale setting over that of a selected view. (Requires WP 4.7) [#21](https://github.com/JoryHogeveen/view-admin-as/issues/21)
 - Enhancement: Added a11y keyboard tab indexes
 - Fix: Reloading when anchor tags are set in the url [#17](https://github.com/JoryHogeveen/view-admin-as/issues/17)
 - Other minor fixes
 
-## 1.6
+## [1.6](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6)
 PR: [#8](https://github.com/JoryHogeveen/view-admin-as/pull/8)
 - Feature: Lock meta boxes [#9](https://github.com/JoryHogeveen/view-admin-as/issues/9)
 - Feature: View as links in user management page [#12](https://github.com/JoryHogeveen/view-admin-as/issues/12)
@@ -30,7 +30,7 @@ PR: [#8](https://github.com/JoryHogeveen/view-admin-as/pull/8)
 - Fix: occasional issues with enabling the Role Defaults module
 - Refactor whole backend into multiple classes for more flexibility in future development
 
-## 1.5.3
+## [1.5.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.5.3)
 PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - Feature: Switch between super admins on network pages (currently only available for superior admins, see [`view_admin_as_superior_admins`](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions-&-Filters) filter)
 - Improvement: Better handling of role defaults for new users
