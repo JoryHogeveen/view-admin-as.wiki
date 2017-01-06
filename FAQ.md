@@ -23,6 +23,12 @@ Example: http://www.your.domain/wp-admin/?reset-view
 ## 4. What data is stored for role defaults and how can I change this?
 Please see the `view_admin_as_role_defaults_meta` filter at [Actions & Filters](https://viewadminas.wordpress.com/documentation/actions-filters/)!
 
+The meta manager (since 1.6.3) provides a UI to edit the meta keys.
+Please follow these guidelines:
+- `%%` stands for a wildcard which could be anything.
+- Avoid the use of special characters. Most meta keys don't use any of these so there is realy no reason to do this.
+- Default meta keys cannot be removed, only disabled.
+
 ## 5. I can't find a user!
 Could it be that this user is an equal user to your's? Example: you are both Admins?
 If so, these are filtered. Viewing Admins can only be done when you are a Super Admin within a network installation.
