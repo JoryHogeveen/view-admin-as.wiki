@@ -10,28 +10,29 @@ Change the meta_keys to use for role defaults.
 
 By default it uses the following meta keys:  
 _`%%` stands for a wildcard which could be anything._
-
-* admin_color   »   The admin color
-* rich_editing   »   Enable/Disable rich editing
-* metaboxhidden_%%   »   Hidden metaboxes
-* meta-box-order_%%   »   Metabox order and locations
-* closedpostboxes_%%   »   Hidden post boxes
-* edit_%%_per_page   »   Amount of items per page in edit.php pages
-* manage%%columnshidden   »   Hidden columns in edit.php pages
-* screen_layout_%%   »   Screen layout (number of columns)
+```
+admin_color            »  The admin color
+rich_editing           »  Enable/Disable rich editing
+metaboxhidden_%%       »  Hidden metaboxes
+meta-box-order_%%      »  Metabox order and locations
+closedpostboxes_%%     »  Hidden post boxes
+edit_%%_per_page       »  Amount of items per page in edit.php pages
+manage%%columnshidden  »  Hidden columns in edit.php pages
+screen_layout_%%       »  Screen layout (number of columns)
+```
 
 The following meta keys are forbidden:  
 _`%%` stands for the table prefix_
-
-* vaa-view-admin-as   »   Meta value for this plugin
-* %%capabilities   »   The user’s capabilities
-* %%user_level   »   The user’s user level
-* session_tokens   »   The user’s session tokens
-* nickname   »   The user’s nickname
-* first_name   »   The user’s first name
-* last_name   »   The user’s last name
-* description   »   The user’s description
-
+```
+vaa-view-admin-as  »  Meta value for this plugin
+%%capabilities     »  The user’s capabilities
+%%user_level       »  The user’s user level
+session_tokens     »  The user’s session tokens
+nickname           »  The user’s nickname
+first_name         »  The user’s first name
+last_name          »  The user’s last name
+description        »  The user’s description
+```
 **Examples:**
 
 ```php
