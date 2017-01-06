@@ -161,15 +161,23 @@ Add or remove options to the die handler pages
 
 ### `vaa_view_admin_as_init`
 **Since: 1.5**  
-Runs after the main class is initialized
+Runs after the main class is initialized and run
 
 ### `vaa_view_admin_as_modules_loaded`
 **Since: 1.6.2**  
 Modules loaded. Hook is used for other modules related to View Admin As
 
 ### `vaa_view_admin_as_db_update`
-**Since: 1.6**
-Main update finished, hook used to update modules
+**Since: 1.6**  
+Fired after main update is finished, hook used to update modules
+
+### `vaa_view_admin_as_do_view`
+**Since: 1.6.3**  
+Fired after main view is set, hook used for modules
+
+### `vaa_view_admin_as_modify_current_user`
+**Since: 1.6.3**  
+Fired after main changes to the current user finished, hook used for modules
 
 ***
 
