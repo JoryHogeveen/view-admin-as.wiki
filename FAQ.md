@@ -26,7 +26,7 @@ Please see the `view_admin_as_role_defaults_meta` filter at [Actions & Filters](
 The meta manager (since 1.6.3) provides a UI to edit the meta keys.
 Please follow these guidelines:
 - `%%` stands for a wildcard which could be anything.
-- Avoid the use of special characters. Most meta keys don't use any of these so there is realy no reason to do this.
+- Avoid special characters. Spaces, quotes etc. are forbidden.
 - Default meta keys cannot be removed, only disabled.
 
 ## 5. I can't find a user!
