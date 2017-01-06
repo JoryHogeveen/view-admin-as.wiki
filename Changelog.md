@@ -1,4 +1,4 @@
-### 1.6.2
+## 1.6.2
 PR: [#23](https://github.com/JoryHogeveen/view-admin-as/pull/23)
 - Feature: A new view! You can now see your site as an unregistered visitor (no need to switch browsers) [#14](https://github.com/JoryHogeveen/view-admin-as/issues/14)
 - Enhancement: Reduced queries for getting the available users to **1**! *Performance improvement to the native WP function `get_users()` (with fallback if needed)* [#24](https://github.com/JoryHogeveen/view-admin-as/issues/24)
@@ -11,7 +11,7 @@ PR: [#23](https://github.com/JoryHogeveen/view-admin-as/pull/23)
 - Fix: Improve capability view handling
 - Other minor fixes
 
-### 1.6.1
+## 1.6.1
 PR: [#20](https://github.com/JoryHogeveen/view-admin-as/pull/20)
 - Feature: Freeze locale, force your own locale setting over that of a selected view. (Requires WP 4.7) [#21](https://github.com/JoryHogeveen/view-admin-as/issues/21)
 - Enhancement: Added a11y keyboard tab indexes
@@ -30,7 +30,7 @@ PR: [#8](https://github.com/JoryHogeveen/view-admin-as/pull/8)
 - Fix: occasional issues with enabling the Role Defaults module
 - Refactor whole backend into multiple classes for more flexibility in future development
 
-### 1.5.3
+## 1.5.3
 PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - Feature: Switch between super admins on network pages (currently only available for superior admins, see [`view_admin_as_superior_admins`](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions-&-Filters) filter)
 - Improvement: Better handling of role defaults for new users
@@ -40,11 +40,11 @@ PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - UI: Fix icon sizes across browsers
 - Tested for WordPress 4.6
 
-#### 1.5.2.1
+## 1.5.2.1
 - Fix: minor bug with displaying role names
 - Fix: minor bug with displaying role defaults menu item
 
-### 1.5.2
+## 1.5.2
 - Feature: Added the [`view_admin_as_superior_admins`](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions-&-Filters) filter. Grant admins the capability to view other admins. There is no UI for this!
 - Improvement: (Module Role Defaults) Added forbidden meta keys to make sure user entered keys (filter) are ok to use.
 - Improvement: (Settings tab) Add the option to group users under their roles. This option is only available when there are less than 15 users and roles, otherwise this is default
@@ -59,7 +59,7 @@ PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - UI: Allow titles to toggle content
 - Resource: Started with [viewadminas.wordpress.com](http://viewadminas.wordpress.com)
 
-### 1.5.1
+## 1.5.1
 - Feature: [`view_admin_as`](https://github.com/JoryHogeveen/view-admin-as/wiki/Custom-capabilities) capability for non-admin users to enable limited access to this plugin (they won’t be able to view or edit equal or admin users and roles). This capability requires the `edit_users` capability (+ `manage_network_users` for multisite installations)
 - Feature: Ability to disable the “screen settings” option for all users that don’t have access to this plugin
 - Fix: die_handler for https
@@ -80,7 +80,7 @@ PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - i18n: All translations are now managed with translate.wordpress.org
 - Screenshots updated
 
-### 1.4.1
+## 1.4.1
 - Improvement: Improve how capabilities are fetched
 - Improvement: Usage of a single instance of the class
 - Tested with WordPress 4.5-Beta4
@@ -92,7 +92,7 @@ PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - Stopped using WordPress default translations since some where not correct for this plugin. All translations are now managed with the plugin
 - Also tested with WordPress 4.5-Beta1
 
-### 1.3.4
+## 1.3.4
 - Improvement: View settings are saved separately for each browser login so you can set different views at the same time if you use different browsers. (incognito also works!)
 - Improvement: View settings are saved for 24 hours. After that they are cleared automatically. (login triggers cleanup)
 - Improvement: Better Ajax handlers
@@ -100,13 +100,13 @@ PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - Improvement: uninstall.php added for cleanup all data. (Sadly does not work for large networks of 10000+ sites or users)
 - Tested with WordPress 4.5-Beta1
 
-### 1.3.3
+## 1.3.3
 - Improvement: Changed “init” hook to “plugins_loaded” for theme support (found some issues with the Genesis Framework, this solved it)
 
-### 1.3.2
+## 1.3.2
 - Feature: Added the ability to filter capabilities by the role defaults (normal and reversed)
 
-### 1.3.1
+## 1.3.1
 - Capability filter improved
 - Fix: constructor for PHP7
 - Fix: Stop loading css and scripts on frontend when no view is selected and the adminbar is disabled
@@ -120,11 +120,11 @@ PR: [#6](https://github.com/JoryHogeveen/view-admin-as/pull/6)
 - Added a FAQ
 - Tested with WordPress 4.4-Beta4
 
-### 1.2.2
+## 1.2.2
 - Added support for users with multiple roles
 - Enabled switching to admin users for multisites (switching to super admins is always disabled!)
 
-### 1.2.1
+## 1.2.1
 Warning fixed
 
 ## 1.2
