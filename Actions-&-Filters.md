@@ -57,8 +57,7 @@ Give admins the capability to view and edit other admins
 @return array requires a returned array of user ID's
 ```
 
-Please note that a superior admin also needs to pass the check for is_super_admin() for this to work.  
-[is_super_admin()](https://developer.wordpress.org/reference/functions/is_super_admin/)
+Please note that a superior admin also needs to pass the check for [is_super_admin()](https://developer.wordpress.org/reference/functions/is_super_admin/) for this to work.  
 
 **Examples:**
 ```php
