@@ -1,3 +1,10 @@
+## [1.6.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.3)
+PR: [#29](https://github.com/JoryHogeveen/view-admin-as/pull/29)
+*	Feature: Meta sync manager UI for the role defaults module [#28](https://github.com/JoryHogeveen/view-admin-as/issues/28)
+*	Feature: Multiple import methods for the role defaults module [#27](https://github.com/JoryHogeveen/view-admin-as/issues/27)
+*	Enhancement: Also update the current user object's capabilities and roles to improve support for other plugins [#32](https://github.com/JoryHogeveen/view-admin-as/issues/32)
+*	Other minor improvements
+
 ## [1.6.2](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.2)
 PR: [#23](https://github.com/JoryHogeveen/view-admin-as/pull/23)
 - Feature: A new view! You can now see your site as an unregistered visitor (no need to switch browsers) [#14](https://github.com/JoryHogeveen/view-admin-as/issues/14)
