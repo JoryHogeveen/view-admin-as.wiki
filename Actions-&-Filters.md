@@ -58,7 +58,7 @@ Give admins the capability to view and edit other admins
 ```
 
 **Note: Super admins only!**  
-All returned user ID's will be validated with `[is_super_admin()](https://developer.wordpress.org/reference/functions/is_super_admin/)`
+All returned user ID's will be validated with [`is_super_admin()`](https://developer.wordpress.org/reference/functions/is_super_admin/)
 
 **Examples:**
 ```php
