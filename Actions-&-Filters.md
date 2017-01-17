@@ -176,9 +176,12 @@ Modules loaded. Hook is used for other modules related to View Admin As
 **Since: 1.6.3**  
 Fired after main view is set, hook used for modules
 
-### `vaa_view_admin_as_modify_current_user`
+### `vaa_view_admin_as_modify_user`  
+*(previously: `vaa_view_admin_as_modify_current_user`)*  
 **Since: 1.6.3**  
-Fired after main changes to the current user finished, hook used for modules
+**Since: 1.6.4** Changed to `vaa_view_admin_as_modify_user`  
+
+Fired after main changes to the current/selected user is finished, hook used for modules
 
 ***
 
