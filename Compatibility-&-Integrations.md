@@ -18,7 +18,7 @@ _Note: Pro version not verified_
 http://my.studiopress.com/themes/genesis/  
 *(and probably other theme frameworks)*  
 **since 1.3.3**  
-Changed "init" hook to "plugins_loaded" for theme support
+Changed `init` hook to `plugins_loaded` for theme support
 
 ## Pods Framework 2.0+
 https://wordpress.org/plugins/pods/  
