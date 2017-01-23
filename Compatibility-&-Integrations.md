@@ -1,6 +1,6 @@
 - [Advanced Access Manager](#advanced-access-manager)
-- BuddyPress
 - bbPress
+- BuddyPress
 - [Genesis Framework](#genesis-framework)
 - [Pods Framework 2.0+](#pods-framework-20)
 - [Members](#members)
