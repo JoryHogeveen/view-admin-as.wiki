@@ -21,10 +21,12 @@ http://my.studiopress.com/themes/genesis/
 Changed "init" hook to "plugins_loaded" for theme support
 
 ## Pods Framework 2.0+
+https://wordpress.org/plugins/pods/  
 **since 0.1** 
 - [x] capability/admin checks
 
 ## Members
+https://wordpress.org/plugins/members/  
 **since 1.2.2**  
 - [x] Support for multiple roles per user.
 
@@ -34,11 +36,13 @@ Changed "init" hook to "plugins_loaded" for theme support
 - [x] access restrictions
 
 ## Restrict User Access 0.13+
+https://wordpress.org/plugins/restrict-user-access/  
 **since 1.6.4**  
 Issue: [#31](https://github.com/JoryHogeveen/view-admin-as/issues/31)  
 Integrated with the access levels as a new view type
 
 ## User Role Editor
+https://wordpress.org/plugins/user-role-editor/  
 **since 1.2.2**  
 - [x] Support for multiple roles per user.
 
@@ -48,10 +52,12 @@ Integrated with the access levels as a new view type
 **since 1.6.4**  
 - [x] capability groups
 
-## User Switching  
+## User Switching
+https://wordpress.org/plugins/user-switching/  
 Not sure why you'd want this but yes, switch-ception is possible!
 
 ## WPFront User Role Editor
+https://wordpress.org/plugins/wpfront-user-role-editor/  
 **since 1.6**  
 - [x] capability list (filter: `members_get_capabilities`)
 - [ ] capability groups (not possible)
