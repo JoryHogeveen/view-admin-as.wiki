@@ -1,4 +1,5 @@
 - [Advanced Access Manager](#advanced-access-manager)
+- [Advanced Access Manager](#advanced-access-manager)
 - [Genesis Framework](#genesis-framework)
 - [Pods Framework 2.0+](#pods-framework-20)
 - [Members](#members)
