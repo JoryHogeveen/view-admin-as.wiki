@@ -20,6 +20,12 @@ http://my.studiopress.com/themes/genesis/
 **since 1.3.3**  
 Changed `init` hook to `plugins_loaded` for theme support
 
+## Groups
+https://wordpress.org/plugins/groups/  
+**since ?**  
+Issue: [#11](https://github.com/JoryHogeveen/view-admin-as/issues/11)  
+In progress
+
 ## Pods Framework 2.0+
 https://wordpress.org/plugins/pods/  
 **since 0.1** 
