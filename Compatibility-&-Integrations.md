@@ -28,7 +28,8 @@ In progress
 
 ## Pods Framework 2.0+
 https://wordpress.org/plugins/pods/  
-**since 0.1** 
+**since 0.1**  
+has its own capability management to determine if the current user is an admin or not. I've used the build in capabilities from Pods to determine whether to show the Pods menu when you are in an other view.  
 - [x] capability/admin checks  
 
 **since 1.6**  
