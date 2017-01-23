@@ -11,8 +11,8 @@
 
 ## Advanced Access Manager
 https://wordpress.org/plugins/advanced-access-manager/  
+_Note: Pro version not verified_  
 **since 1.6.3**  
-_Note: Pro version not verified_
 
 ## Genesis Framework
 http://my.studiopress.com/themes/genesis/  
@@ -53,6 +53,7 @@ Integrated with the access levels as a new view type
 
 ## User Role Editor
 https://wordpress.org/plugins/user-role-editor/  
+_Note: Pro version not verified_  
 **since 1.2.2**  
 - [x] Support for multiple roles per user.
 
