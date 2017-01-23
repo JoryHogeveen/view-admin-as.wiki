@@ -1,11 +1,11 @@
-- Advanced Access Manager
-- Genesis Framework
-- Pods Framework 2.0+
-- Members
-- Restrict User Access 0.13+
-- User Role Editor
-- User Switching
-- WPFront User Role Editor
+- [Advanced Access Manager](#advanced-access-manager)
+- [Genesis Framework](#genesis-framework)
+- [Pods Framework 2.0+](#pods-framework-20)
+- [Members](#members)
+- [Restrict User Access 0.13+](#restrict-user-access-013)
+- [User Role Editor](#user-role-editor)
+- [User Switching](#user-switching)
+- [WPFront User Role Editor](#wpfront-user-role-editor)
 
 # Details:
 
