@@ -23,7 +23,10 @@ Changed `init` hook to `plugins_loaded` for theme support
 ## Pods Framework 2.0+
 https://wordpress.org/plugins/pods/  
 **since 0.1** 
-- [x] capability/admin checks
+- [x] capability/admin checks  
+
+**since 1.6**  
+- [x] capability list (filter: `members_get_capabilities`)
 
 ## Members
 https://wordpress.org/plugins/members/  
