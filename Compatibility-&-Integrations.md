@@ -1,3 +1,5 @@
+This plugin will work with most other plugins but these are tested:
+
 - [Advanced Access Manager](#advanced-access-manager)
 - bbPress
 - BuddyPress
