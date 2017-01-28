@@ -21,7 +21,7 @@ And if even that doesn't work just add "?reset-view" in the address bar and you'
 Example: http://www.your.domain/wp-admin/?reset-view
 
 ## 4. What data is stored for role defaults and how can I change this?
-Please see the `view_admin_as_role_defaults_meta` filter at [Actions & Filters](https://viewadminas.wordpress.com/documentation/actions-filters/)!
+Please see the `view_admin_as_role_defaults_meta` filter at [Actions & Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions-&-Filters)!
 
 The meta manager (since 1.6.3) provides a UI to edit the meta keys.
 Please follow these guidelines:
@@ -34,7 +34,7 @@ Could it be that this user is an equal user to your's? Example: you are both Adm
 If so, these are filtered. Viewing Admins can only be done when you are a Super Admin within a network installation.
 
 Why? To protect your fellow admin! You have no power over equal users..
-*Unless you are a superior admin... [Read more](https://viewadminas.wordpress.com/documentation/actions-filters/#view_admin_as_superior_admins "Read more")*
+*Unless you are a superior admin... [Read more](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions-&-Filters#view_admin_as_superior_admins)*
 
 If this is not the case, please make sure you aren't overlooking something.
 If that is not the case, please contact me! See next item.
