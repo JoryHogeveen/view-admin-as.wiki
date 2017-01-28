@@ -1,3 +1,12 @@
+## 1.6.4
+PR:  [36](https://github.com/JoryHogeveen/view-admin-as/pull/36) & [34](https://github.com/JoryHogeveen/view-admin-as/pull/34)
+*	Feature: Integration with the "Restrict User Access" (RUA) plugin. Introduces a new view type "access levels" when this plugin is activated. [#31](https://github.com/JoryHogeveen/view-admin-as/issues/31)
+*	Enhancement: Improve compatibility with plugins that use the current user object. Related: [#32](https://github.com/JoryHogeveen/view-admin-as/issues/32)
+*	Enhancement: Improve compatibility with plugins that use the role objects.
+*	Enhancement: Redirect to homepage when selecting the visitor view.
+*	Enhancement: Integrate with the capability groups in plugin "User Role Editor".
+*	Fix: Started to use CodeClimate for style checks + applied fixes. [#37](https://github.com/JoryHogeveen/view-admin-as/issues/37)
+
 ## [1.6.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.3)
 PR: [#29](https://github.com/JoryHogeveen/view-admin-as/pull/29)
 *	Feature: Meta sync manager UI for the role defaults module [#28](https://github.com/JoryHogeveen/view-admin-as/issues/28)
