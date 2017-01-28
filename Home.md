@@ -1,4 +1,4 @@
-Welcome to the view-admin-as wiki!
+Welcome to the View Admin As wiki!
 
 * [Complete changelog](https://github.com/JoryHogeveen/view-admin-as/wiki/Changelog)
 * [FAQ](https://github.com/JoryHogeveen/view-admin-as/wiki/FAQ)
