@@ -103,8 +103,8 @@ Change expiration time for view meta
 **Since: 1.6.2**  
 Add basic view types for automated use in JS and view data validation
 ```
-@param  array
-@return array
+@param  array of strings (view types)
+@return array of strings (view types)
 ```
 * Menu items require the class `vaa-{TYPE}-item` (through the `add_node()` meta key)
 * Menu items require the `rel` attribute for the view data to be send (string or numeric)
@@ -116,8 +116,8 @@ Add basic view types for automated use in JS and view data validation
 **Since: 1.6.2**  
 Validate the data for a view type
 ```
-@param  mixed  unvalidated view data
-@return mixed  validated view data
+@param  mixed  unvalidated view data for type
+@return mixed  validated view data for type
 ```
 
 ***
@@ -134,6 +134,7 @@ Get all capabilities (also checks for other known plugins)
 
 ### `view_admin_as_add_capabilities`  
 *(previously: `_vaa_add_capabilities`)*  
+NOTE: ONLY add capabilities used by this plugin!  
 
 **Since: 1.5**  
 **Since: 1.6.3** Changed to `view_admin_as_add_capabilities`  
@@ -150,8 +151,11 @@ Add capabilities to the list of this plugin's capabilities
 Add or remove options to the die handler pages
 ```
 @param  array  $options {
-    @type  string  $text  The text to show
-    @type  string  $url   The link
+	Required array of arrays.
+	@type  array {
+		@type  string  $text  The text to show.
+		@type  string  $url   The link.
+	}
 }
 @return array
 ```
@@ -162,26 +166,39 @@ Add or remove options to the die handler pages
 
 ### `vaa_view_admin_as_init`
 **Since: 1.5**  
-Runs after the main class is initialized and run
+Runs after the main class is initialized and run.
+```
+@param  VAA_View_Admin_As  $this  The main View Admin As object.
+```
 
 ### `vaa_view_admin_as_db_update`
 **Since: 1.6**  
-Fired after main update is finished, hook used to update modules
+Fired after main update is finished, hook used to update modules.
 
 ### `vaa_view_admin_as_modules_loaded`
 **Since: 1.6.2**  
-Modules loaded. Hook is used for other modules related to View Admin As
+Modules loaded. Hook is used for other modules related to View Admin As.
+```
+@param  VAA_View_Admin_As  $this  The main View Admin As object.
+```
 
 ### `vaa_view_admin_as_do_view`
 **Since: 1.6.3**  
-Fired after main view is set, hook used for modules
+Fired after main view is set, hook used for modules.
+```
+@param  array  Current view data
+```
+_Temporary modifications to the current user are set on priority 99._
 
 ### `vaa_view_admin_as_modify_user`  
 *(previously: `vaa_view_admin_as_modify_current_user`)*  
 **Since: 1.6.3**  
 **Since: 1.6.4** Changed to `vaa_view_admin_as_modify_user`  
-
-Fired after main changes to the current/selected user is finished, hook used for modules
+Fired after main changes to the current/selected user is finished, hook used for modules.
+```
+@param  WP_User  $user        The modified user object.
+@param  bool     $accessible  Are the needed WP_User properties and methods accessible?
+```
 
 ***
 
