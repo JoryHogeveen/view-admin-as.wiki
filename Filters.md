@@ -17,6 +17,7 @@
 - [view_admin_as_allowed_global_settings_{ID}](#view_admin_as_allowed_global_settings_id)
 - [view_admin_as_default_user_settings_{ID}](#view_admin_as_default_user_settings_id)
 - [view_admin_as_allowed_user_settings_{ID}](#view_admin_as_allowed_user_settings_id)
+- [view_admin_as_toolbar_classes](#view_admin_as_toolbar_classes)
 
 ***
 
@@ -277,6 +278,16 @@ _ID is not set for core settings: `view_admin_as_allowed_user_settings`_
     Settings array (key = setting name).
     @type  array  Array of allowed values.
 }
+@return array
+```
+
+***
+
+### `view_admin_as_toolbar_classes`
+**Since: 1.6**  
+Add classes to the VAA toolbar menu (front only)  
+```
+@param  array  $array  Empty array.
 @return array
 ```
 
