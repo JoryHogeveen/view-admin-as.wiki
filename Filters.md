@@ -1,3 +1,7 @@
+- [Click here for Actions](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions)
+
+***
+
 ### `view_admin_as_role_defaults_meta`  
 **Since 1.4**  
 Change the meta_keys to use for role defaults.
