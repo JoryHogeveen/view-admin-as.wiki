@@ -129,15 +129,19 @@ Add basic view types for automated use in JS and view data validation
 
 ### `view_admin_as_validate_view_data_{TYPE}`
 **Since: 1.6.2**  
-Validate the data for a view type
+**Since: 1.7** Added first NULL parameter and third $key parameter.  
+Validate the data for a view type.
+**Hook is required!**
 ```
-@param  mixed  unvalidated view data for type
-@return mixed  validated view data for type
+@param  null    $null   Ensures a validation filter is required.
+@param  mixed   $value  Unvalidated view data.
+@param  string  $key    The data key.
+@return mixed   validated view data for type
 ```
 
 ***
 
-### `view_admin_as_update_view_{KEY}`
+### `view_admin_as_handle_ajax_{KEY}`
 **Since: 1.7**  
 Ajax return filters.
 ```
