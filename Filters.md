@@ -2,6 +2,19 @@
 
 ***
 
+- [view_admin_as_role_defaults_meta](#view_admin_as_role_defaults_meta)
+- [view_admin_as_superior_admins](#view_admin_as_superior_admins)
+- [view_admin_as_view_expiration](#view_admin_as_view_expiration)
+- [view_admin_as_view_types](#view_admin_as_view_types)
+- [view_admin_as_validate_view_data_{TYPE}](#view_admin_as_validate_view_data_type)
+- [view_admin_as_handle_ajax_{KEY}](#view_admin_as_handle_ajax_key)
+- [view_admin_as_update_view_{KEY}](#view_admin_as_update_view_key)
+- [view_admin_as_get_capabilities](#view_admin_as_get_capabilities)
+- [view_admin_as_add_capabilities](#view_admin_as_add_capabilities)
+- [view_admin_as_error_page_options](#view_admin_as_error_page_options)
+
+***
+
 ### `view_admin_as_role_defaults_meta`  
 **Since 1.4**  
 Change the meta_keys to use for role defaults.
@@ -121,6 +134,42 @@ Validate the data for a view type
 @param  mixed  unvalidated view data for type
 @return mixed  validated view data for type
 ```
+
+***
+
+### `view_admin_as_update_view_{KEY}`
+**Since: 1.7**  
+Ajax return filters.
+```
+@param   null    $null   Null.
+@param   mixed   $value  View data value.
+@param   string  $key    View data key.
+@return  bool|array {
+    In case of array. Uses wp_json_return() structure.
+    @type  bool   $success  Send JSON success or error?
+    @type  array  $data {
+        Optional extra data to send with the JSON return.
+        In case of a view the page normally refreshes.
+        @type  string  $redirect  (URL) Redirect the user?
+        @type  string  $display   Options: notice   A notice type in the admin bar
+                                           popup    A popup/overlay with content
+        @type  string  $type      Options: success  Ureka! (green)      - Default when $success is true
+                                           error    Send an error (red) - Default when $success is false
+                                           message  Just a message (blue)
+                                           warning  Send a warning (orange)
+        @type  string  $text      The text to show
+        @type  array   $list      Show multiple messages (Popup only)
+        @type  string  $textarea  Textarea content (Popup only)
+    }
+}
+```
+
+***
+
+### `view_admin_as_update_view_{KEY}`
+**Since: 1.7**  
+See `view_admin_as_handle_ajax_{KEY}`  
+This is the filter triggered for registerd view types.
 
 ***
 
