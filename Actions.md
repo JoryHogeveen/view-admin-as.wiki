@@ -1,3 +1,7 @@
+- [Click here for Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters)
+
+***
+
 ### `vaa_view_admin_as_init`
 **Since: 1.5**  
 Runs after the main class is initialized and run.
