@@ -12,6 +12,10 @@
 - [view_admin_as_get_capabilities](#view_admin_as_get_capabilities)
 - [view_admin_as_add_capabilities](#view_admin_as_add_capabilities)
 - [view_admin_as_error_page_options](#view_admin_as_error_page_options)
+- [view_admin_as_default_global_settings_{ID}](#view_admin_as_default_global_settings_id)
+- [view_admin_as_allowed_global_settings_{ID}](#view_admin_as_allowed_global_settings_id)
+- [view_admin_as_default_user_settings_{ID}](#view_admin_as_default_user_settings_id)
+- [view_admin_as_allowed_user_settings_{ID}](#view_admin_as_allowed_user_settings_id)
 
 ***
 
@@ -211,6 +215,56 @@ Add or remove options to the die handler pages
 		@type  string  $text  The text to show.
 		@type  string  $url   The link.
 	}
+}
+@return array
+```
+
+***
+
+### `view_admin_as_default_global_settings_{ID}`
+**Since: 1.7**  
+Set the default global settings.  
+_ID is not set for core settings: `view_admin_as_default_global_settings`_
+```
+@param  array
+@return array
+```
+
+***
+
+### `view_admin_as_allowed_global_settings_{ID}`
+**Since: 1.7**  
+Set the allowed global settings.  
+_ID is not set for core settings: `view_admin_as_allowed_global_settings`_
+```
+@param  array {
+    Settings array (key = setting name).
+    @type  array  Array of allowed values.
+}
+@return array
+```
+
+***
+
+### `view_admin_as_default_user_settings_{ID}`
+**Since: 1.7**  
+Set the default settings for users.  
+_ID is not set for core settings: `view_admin_as_default_user_settings`_
+```
+@param  array
+@return array
+```
+
+***
+
+### `view_admin_as_allowed_user_settings_{ID}`
+**Since: 1.7**  
+Set the allowed settings for users.  
+_ID is not set for core settings: `view_admin_as_allowed_user_settings`_
+```
+@param  array {
+    Settings array (key = setting name).
+    @type  array  Array of allowed values.
 }
 @return array
 ```
