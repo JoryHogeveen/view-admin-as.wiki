@@ -50,6 +50,9 @@ Fired after main changes to the current/selected user is finished, hook used for
 * `vaa_admin_bar_settings_before` Add items at the beginning of the settings group
 * `vaa_admin_bar_settings_after` Add items at the end of the settings group
 * `vaa_admin_bar_caps_before` Add items at the beginning of the capabilities group
+* `vaa_admin_bar_caps_manager_before` Add items at the before of the caps selection options
+* `vaa_admin_bar_caps_actions_before` Add items at the before of the caps actions
+* `vaa_admin_bar_caps_actions_after` Add items at the after of the caps actions
 * `vaa_admin_bar_caps_after` Add items at the end of the capabilities group
 * `vaa_admin_bar_roles_before` Add items at the beginning of the roles group
 * `vaa_admin_bar_roles_after` Add items at the end of the roles group
