@@ -11,7 +11,7 @@
 - [view_admin_as_update_view_{KEY}](#view_admin_as_update_view_key)
 - [view_admin_as_get_capabilities](#view_admin_as_get_capabilities)
 - [view_admin_as_add_capabilities](#view_admin_as_add_capabilities)
-- [vaa_view_admin_as_script_localization](#vaa_view_admin_as_script_localization)
+- [view_admin_as_script_localization](#vaa_view_admin_as_script_localization)
 - [view_admin_as_error_page_options](#view_admin_as_error_page_options)
 - [view_admin_as_default_global_settings_{ID}](#view_admin_as_default_global_settings_id)
 - [view_admin_as_allowed_global_settings_{ID}](#view_admin_as_allowed_global_settings_id)
@@ -206,7 +206,7 @@ Add capabilities to the list of this plugin's capabilities
 
 ***
 
-### `vaa_view_admin_as_script_localization`
+### `view_admin_as_script_localization`
 **Since: 1.7**  
 Add data to the VAA script localization
 ```
