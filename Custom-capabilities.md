@@ -16,11 +16,3 @@ Since: 1.5.2
 
 Grant access to the role defaults module for non-admin users.  
 This capability needs to be accompanied by `view_admin_as`
-
-## view_admin_as_role_manager
-
-`view_admin_as_role_manager`  
-Since: 1.7
-
-Grant access to the role manager module for non-admin users.  
-This capability needs to be accompanied by `view_admin_as`
