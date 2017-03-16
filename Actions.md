@@ -59,7 +59,7 @@ Fired after main changes to the current/selected user is finished, hook used for
 * `vaa_admin_bar_users_before` Add items at the beginning of the users group
 * `vaa_admin_bar_users_after` Add items at the end of the users group
 
-All actions can be used like the regular `admin_bar_menu` hook  
+All actions can be used like the regular `admin_bar_menu` hook and have 3 parameters:  
 ```
 @param  object  WP_Admin_Bar.
 @param  string  Current root item.
