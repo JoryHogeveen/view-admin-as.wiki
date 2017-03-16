@@ -63,7 +63,7 @@ All actions can be used like the regular `admin_bar_menu` hook and have 3 parame
 ```
 @param  object  WP_Admin_Bar.
 @param  string  Current root item.
-@param  string  Main VAA root item.
+@param  string  Main VAA root item (can be the same as the current root).
 ```
 
 ***
