@@ -61,8 +61,9 @@ Fired after main changes to the current/selected user is finished, hook used for
 
 All actions can be used like the regular `admin_bar_menu` hook  
 ```
-@param  object  WP_Admin_Bar
-@param  string  Current root item
+@param  object  WP_Admin_Bar.
+@param  string  Current root item.
+@param  string  Main VAA root item.
 ```
 
 ***
