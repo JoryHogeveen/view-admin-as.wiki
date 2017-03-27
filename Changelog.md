@@ -12,8 +12,6 @@ PR: [42](https://github.com/JoryHogeveen/view-admin-as/pull/42)
 *	[Wiki (documentation) updated](https://github.com/JoryHogeveen/view-admin-as/wiki).
 *	Screenshots & Banners updated.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/42)
-
 ## [1.6.4](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.4)
 PR: [36](https://github.com/JoryHogeveen/view-admin-as/pull/36) & [34](https://github.com/JoryHogeveen/view-admin-as/pull/34)
 *	Feature: Integration with the "Restrict User Access" (RUA) plugin. Introduces a new view type "access levels" when this plugin is activated. [#31](https://github.com/JoryHogeveen/view-admin-as/issues/31)
