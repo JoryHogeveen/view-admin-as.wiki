@@ -1,4 +1,4 @@
-## 1.7
+## [1.7](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7)
 PR: [42](https://github.com/JoryHogeveen/view-admin-as/pull/42)
 *	Feature: New module Role manager. Add, edit and/or remove roles and grant or deny them capabilities. [#43](https://github.com/JoryHogeveen/view-admin-as/issues/43)
 *	Feature: Module Role Defaults: Added the option to copy defaults from one role to another (or multiple). [#44](https://github.com/JoryHogeveen/view-admin-as/issues/44)
