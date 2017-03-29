@@ -129,7 +129,9 @@ Add basic view types for automated use in JS and view data validation
 ```
 * Menu items require the class `vaa-{TYPE}-item` (through the `add_node()` meta key)
 * Menu items require the `rel` attribute for the view data to be send (string or numeric)
-* Menu items require the `href` attribute (the node needs to be an `<a>` element), I'd set it to `#`
+* Menu items require the `href` attribute (the node needs to be an `<a>` element).
+* See: VAA_API::get_vaa_action_link()
+* See: VAA_View_Admin_As_Admin_Bar::do_view_title()
 
 ***
 
