@@ -180,7 +180,7 @@ Ajax return filters.
 
 ### `view_admin_as_update_view_{KEY}`
 **Since: 1.7**  
-See `view_admin_as_handle_ajax_{KEY}`  
+See [`view_admin_as_handle_ajax_{KEY}`](#view_admin_as_handle_ajax_key)  
 This is the filter triggered for registerd view types.
 
 ***
