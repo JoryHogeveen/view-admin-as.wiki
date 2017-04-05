@@ -9,9 +9,13 @@ Runs after the main class is initialized and run.
 @param  VAA_View_Admin_As  $this  The main View Admin As object.
 ```
 
+***
+
 ### `vaa_view_admin_as_db_update`
 **Since: 1.6**  
 Fired after main update is finished, hook used to update modules.
+
+***
 
 ### `vaa_view_admin_as_modules_loaded`
 **Since: 1.6.2**  
@@ -20,6 +24,8 @@ Modules loaded. Hook is used for other modules related to View Admin As.
 @param  VAA_View_Admin_As  $this  The main View Admin As object.
 ```
 
+***
+
 ### `vaa_view_admin_as_do_view`
 **Since: 1.6.3**  
 Fired after main view is set, hook used for modules.
@@ -27,6 +33,8 @@ Fired after main view is set, hook used for modules.
 @param  array  Current view data
 ```
 _Temporary modifications to the current user are set on priority 99._
+
+***
 
 ### `vaa_view_admin_as_modify_user`  
 *(previously: `vaa_view_admin_as_modify_current_user`)*  
