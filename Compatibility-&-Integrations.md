@@ -4,11 +4,11 @@ This plugin will work with most other plugins but these are tested:
 - bbPress
 - BuddyPress
 - [Genesis Framework](#genesis-framework) *(and probably other theme frameworks)*
-- Gravity Forms
+- [Gravity Forms](#gravity-forms)
 - [Pods Framework 2.0+](#pods-framework-20)
 - [Members](#members)
 - [Restrict User Access 0.13+](#restrict-user-access-013) *(Custom integration: adds a view type for access levels)*
-- User Roles and Capabilities
+- [User Roles and Capabilities](#user-roles-and-capabilities)
 - [User Role Editor](#user-role-editor) *(Pro version not verified)*
 - [User Switching](#user-switching) *(Not sure why you'd want this but yes, switch-ception is possible!)*
 - [WPFront User Role Editor](#wpfront-user-role-editor)
