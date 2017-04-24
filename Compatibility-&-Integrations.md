@@ -24,7 +24,12 @@ _Note: Pro version not verified_
 http://my.studiopress.com/themes/genesis/  
 *(and probably other theme frameworks)*  
 **since 1.3.3**  
-Changed `init` hook to `plugins_loaded` for theme support
+Changed `init` hook to `plugins_loaded` for theme support  
+
+## Gravity Forms
+http://www.gravityforms.com/  
+**since 1.7.1**  
+- [x] capability list
 
 ## Groups
 https://wordpress.org/plugins/groups/  
@@ -55,7 +60,12 @@ https://wordpress.org/plugins/members/
 https://wordpress.org/plugins/restrict-user-access/  
 **since 1.6.4**  
 Issue: [#31](https://github.com/JoryHogeveen/view-admin-as/issues/31)  
-Integrated with the access levels as a new view type
+Integrated with the access levels as a new view type  
+
+## User Roles and Capabilities
+https://wordpress.org/plugins/user-roles-and-capabilities/  
+**since 1.7.1**  
+- [x] capability list
 
 ## User Role Editor
 https://wordpress.org/plugins/user-role-editor/  
