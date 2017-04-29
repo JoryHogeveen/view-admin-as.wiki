@@ -10,7 +10,7 @@ PR: [42](https://github.com/JoryHogeveen/view-admin-as/pull/42)
 *	**Compatibility:** Tested with WordPress 4.8 (alpha) and requires WordPress 4.1 or higher (was 3.5).
 *	**Fix:** Fixed all major [CodeClimate](https://codeclimate.com/github/JoryHogeveen/view-admin-as) issues. All green now!
 *	**Updated:** [Wiki (documentation)](https://github.com/JoryHogeveen/view-admin-as/wiki).
-*	**Updated:** Screenshots & Banners.
+*	**Updated/Added:** Screenshots & Banners.
 
 ## [1.6.4](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.4)
 PR: [36](https://github.com/JoryHogeveen/view-admin-as/pull/36) & [34](https://github.com/JoryHogeveen/view-admin-as/pull/34)
