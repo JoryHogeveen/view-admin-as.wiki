@@ -1,3 +1,14 @@
+## [1.7.1](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.1)
+PR: [48](https://github.com/JoryHogeveen/view-admin-as/pull/48)
+
+*	**Feature:** Module Role Manager: Rename roles. [#47](https://github.com/JoryHogeveen/view-admin-as/issues/47)
+*	**Enhancement:** Improve fetching available capabilities for a super admin. It now also checks for registered custom post type and taxonomy capabilities and more other plugins.
+*	**Compatibility:** Also use the `user_has_cap` filter besides `map_meta_cap` to further improve capability and role view compatibility.
+*	**UI:** Add submenu scrollbar when there are too much users under a role. [#49](https://github.com/JoryHogeveen/view-admin-as/issues/49)
+*	**UI:** Module Role Manager: Show original role name for reference.
+*	**Accessibility:** Fix tabindex for some nodes that have form elements.
+*	**Updated:** Screenshots.
+
 ## [1.7](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7)
 PR: [42](https://github.com/JoryHogeveen/view-admin-as/pull/42)
 *	**Feature:** New module Role manager. Add, edit and/or remove roles and grant or deny them capabilities. [#43](https://github.com/JoryHogeveen/view-admin-as/issues/43)
