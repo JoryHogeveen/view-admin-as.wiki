@@ -5,6 +5,7 @@ This plugin will work with most other plugins but these are tested:
 - BuddyPress
 - [Genesis Framework](#genesis-framework) *(and probably other theme frameworks)*
 - [Gravity Forms](#gravity-forms)
+- [Groups 2.1+](#groups)
 - [Pods Framework 2.0+](#pods-framework-20)
 - [Members](#members)
 - [Restrict User Access 0.13+](#restrict-user-access-013) *(Custom integration: adds a view type for access levels)*
@@ -33,9 +34,9 @@ http://www.gravityforms.com/
 
 ## Groups
 https://wordpress.org/plugins/groups/  
-**since ?**  
-Issue: [#11](https://github.com/JoryHogeveen/view-admin-as/issues/11)  
-In progress
+**since 1.7.2**  
+Integration not 100%.  
+More info: [#11](https://github.com/JoryHogeveen/view-admin-as/issues/11)  
 
 ## Pods Framework 2.0+
 https://wordpress.org/plugins/pods/  
