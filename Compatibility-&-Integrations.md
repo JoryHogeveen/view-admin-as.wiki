@@ -32,7 +32,7 @@ http://www.gravityforms.com/
 **since 1.7.1**  
 - [x] capability list
 
-## Groups
+## Groups 2.1+
 https://wordpress.org/plugins/groups/  
 **since 1.7.2**  
 Integration not 100%.  
