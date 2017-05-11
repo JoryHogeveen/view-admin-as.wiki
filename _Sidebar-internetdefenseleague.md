@@ -1,0 +1,1 @@
+![Member of The Internet Defense League](http://internetdefenseleague.org/images/badges/final/shield_badge.png)
