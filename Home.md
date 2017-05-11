@@ -1,18 +1,18 @@
 ## Welcome to the View Admin As wiki!
 
-**Getting started**:
+#### Getting started:
 
 * [Compatibility & Integrations](https://github.com/JoryHogeveen/view-admin-as/wiki/Compatibility-&-Integrations)
 * [Complete changelog](https://github.com/JoryHogeveen/view-admin-as/wiki/Changelog)
 * [FAQ](https://github.com/JoryHogeveen/view-admin-as/wiki/FAQ)
 
-**Documentation** _(Last updated for version 1.7.1)_:
+#### Documentation _(Last updated for version 1.7.1)_:
 
 * [Actions](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions)
 * [Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters)
 * [Custom capabilities](https://github.com/JoryHogeveen/view-admin-as/wiki/Custom-capabilities)
 
-**Want to contribute?**
+#### Want to contribute?
 
 * [New idea/feature](https://github.com/JoryHogeveen/view-admin-as/issues/new)
 * [New pull request](https://github.com/JoryHogeveen/view-admin-as/compare)
