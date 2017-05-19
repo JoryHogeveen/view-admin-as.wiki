@@ -9,6 +9,7 @@
 - [view_admin_as_validate_view_data_{TYPE}](#view_admin_as_validate_view_data_type)
 - [view_admin_as_handle_ajax_{KEY}](#view_admin_as_handle_ajax_key)
 - [view_admin_as_update_view_{KEY}](#view_admin_as_update_view_key)
+- [view_admin_as_user_has_cap_priority](#view_admin_as_user_has_cap_priority)
 - [view_admin_as_get_capabilities](#view_admin_as_get_capabilities)
 - [view_admin_as_add_capabilities](#view_admin_as_add_capabilities)
 - [view_admin_as_script_localization](#view_admin_as_script_localization)
@@ -182,6 +183,17 @@ Ajax return filters.
 **Since: 1.7**  
 See [`view_admin_as_handle_ajax_{KEY}`](#view_admin_as_handle_ajax_key)  
 This is the filter triggered for registerd view types.
+
+***
+
+### `view_admin_as_user_has_cap_priority`
+**Since: 1.7.2**  
+The priority value of the VAA `user_has_cap` filter.  
+Runs as last for caps views and as first for all other views.
+```
+@param   int  $priority
+@return  int
+```
 
 ***
 
