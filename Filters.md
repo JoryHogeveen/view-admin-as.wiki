@@ -106,6 +106,10 @@ function my_superior_admins() {
 	}
 }
 ```
+The best way to do this is by creating a new file in the `/wp-content/mu-plugins/` directory. There you can create a new file `vaa-superior-admin.php` where you add this code.
+The `mu-plugins` are "Must Use plugins" that are loaded at the beginning of WP (even before all other plugins). Also, they cannot be edited anywhere in the WP UI.
+
+Gist snippet example: https://gist.github.com/JoryHogeveen/256292fc4bf87d69c0ba5ca473a61eee
 
 ***
 
