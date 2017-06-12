@@ -63,6 +63,9 @@ https://wordpress.org/plugins/restrict-user-access/
 Issue: [#31](https://github.com/JoryHogeveen/view-admin-as/issues/31)  
 Integrated with the access levels as a new view type  
 
+**since 1.7.2**  
+RUA update required! v0.15.1 - https://github.com/intoxstudio/restrict-user-access/pull/11
+
 ## User Roles and Capabilities
 https://wordpress.org/plugins/user-roles-and-capabilities/  
 **since 1.7.1**  
