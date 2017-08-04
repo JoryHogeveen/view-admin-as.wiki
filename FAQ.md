@@ -21,7 +21,7 @@ And if even that doesn't work just add "?reset-view" in the address bar and you'
 Example: http://www.your.domain/wp-admin/?reset-view
 
 ## 4. What data is stored for role defaults and how can I change this?
-Please see the `view_admin_as_role_defaults_meta` filter at [Actions & Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions-&-Filters)!
+Please see the [`view_admin_as_role_defaults_meta` filter](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters#view_admin_as_role_defaults_meta)!
 
 The meta manager (since 1.6.3) provides a UI to edit the meta keys.
 Please follow these guidelines:
