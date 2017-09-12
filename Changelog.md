@@ -1,3 +1,16 @@
+## [1.7.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.3)
+PR: [#68](https://github.com/JoryHogeveen/view-admin-as/pull/68)
+*	**Feature:** Role Manager: Import/Export roles. [#51](https://github.com/JoryHogeveen/view-admin-as/issues/51) & [PR #62](https://github.com/JoryHogeveen/view-admin-as/pull/62)
+*	**Feature/Enhancement:** Option to disable super admin status when a view is active and modifies the current user. [#53](https://github.com/JoryHogeveen/view-admin-as/issues/53) & [PR #61](https://github.com/JoryHogeveen/view-admin-as/pull/61)
+*	**Enhancement:** Role Manager: Show custom capabilities that are not yet stored but used in an active caps view [#70](https://github.com/JoryHogeveen/view-admin-as/issues/70)
+*	**Enhancement:** Prevent duplicate names when fetching capabilities from WP objects.
+*	**Enhancement:** Allow this plugin to be installed as a must-use plugin. [#71](https://github.com/JoryHogeveen/view-admin-as/issues/71)
+	*	More info: [Docs: Install as a must-use plugin](https://github.com/JoryHogeveen/view-admin-as#install-as-a-must-use-plugin) & [WP codex: mu-plugins](https://codex.wordpress.org/Must_Use_Plugins)
+*	**Enhancement:** Role Defaults: Enhance meta key comparison.
+*	**UI:** Option tooltips. [#67](https://github.com/JoryHogeveen/view-admin-as/issues/67)
+*	**UI:** Enhance full popup caps view.
+*	**Refactoring:** Fix base class name.
+
 ## [1.7.2](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.2)
 PR: [#54](https://github.com/JoryHogeveen/view-admin-as/pull/54) & [#59 - Groups integration](https://github.com/JoryHogeveen/view-admin-as/pull/59)
 *	**Feature:** Integration with the "Groups" plugin. Introduces a new view type `groups` when this plugin is activated. [#11](https://github.com/JoryHogeveen/view-admin-as/issues/11)
