@@ -1,4 +1,5 @@
 # Welcome to the View Admin As wiki!
+Last updated for version 1.7.3
 
 ## Getting started:
 
@@ -7,7 +8,6 @@
 * [FAQ](https://github.com/JoryHogeveen/view-admin-as/wiki/FAQ)
 
 ## Documentation
-_(Last updated for version 1.7.2)_:
 
 * [Actions](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions)
 * [Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters)
