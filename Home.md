@@ -5,7 +5,6 @@ Last updated for version 1.7.3
 
 * [Installation](https://github.com/JoryHogeveen/view-admin-as/wiki/Installation)
 * [Compatibility & Integrations](https://github.com/JoryHogeveen/view-admin-as/wiki/Compatibility-&-Integrations)
-* [Complete changelog](https://github.com/JoryHogeveen/view-admin-as/wiki/Changelog)
 * [FAQ](https://github.com/JoryHogeveen/view-admin-as/wiki/FAQ)
 
 ## Documentation
@@ -23,13 +22,15 @@ Last updated for version 1.7.3
 * [Review - Give 5 stars on WordPress.org!](https://wordpress.org/support/plugin/view-admin-as/reviews/)
 * [Donate - Buy me a coffee!](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=YGPLMLU7XQ9E8&lc=US&item_name=View%20Admin%20As&item_number=JWPP%2dVAA&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest)
 
-## Developer notes
-You can find me here:
+## General info
+* [Complete changelog](https://github.com/JoryHogeveen/view-admin-as/wiki/Changelog)
 
+### You can find me here:
 *	[Keraweb](http://www.keraweb.nl/ "Keraweb")
 *	[Keraweb @ Slack](https://keraweb.slack.com/ "Keraweb") (User `keraweb`)
 *	[LinkedIn](https://nl.linkedin.com/in/joryhogeveen "LinkedIn profile")
 
+### Developer notes
 This plugin will only be useful for admins (network super admins or regular admins). It will not add functionalities for other roles unless you specifically apply custom capabilities for those users.
 Also keep in mind that switching to users that have equal roles is disabled. (regular admins to regular admins + super admins to super admins)
 
