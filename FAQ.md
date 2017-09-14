@@ -43,15 +43,23 @@ If that is not the case, please contact me! See next item.
 Please let me know through the support and add a plugins and themes list! :)
 
 ## 7. Is this plugin safe? Even for production websites?
-You have nothing to worry about. All the plugin functionality is only run if a user is logged in AND is allowed to use this plugin (website admin or custom capabilities).
-Only if the above requirements are OK will this plugin do anything.
-Your view is stored separately so your user will keep the normal roles and capabilities.
-All settings, views, capabilities, etc. are checked before applied.
+You have nothing to worry about.  
+All the plugin functionality is only run if the user is logged in AND is allowed to use this plugin (website admin or custom capabilities).  
+**This plugin will do absolutely nothing if the above requirements are not met.**
+
+* Your view is stored separately so your user will keep the normal roles and capabilities.
+* All settings, views, capabilities, etc. are verified before applied.
+* Passwords are not (and cannot be) revealed.
+* Fully written with the WordPress coding and security standards. 
+* Full support for SSL (https).
 
 So basically if your admin users are safe, this plugin will be safe.
 Note: if your admin users aren't safe, this plugin is the last one to worry about ;)
 
-## 8. Why this plugin?
+## 8. Does this plugin work as a must-use plugin (mu-plugin)?
+Yes, see [Installation: Install as a must-use plugin](https://github.com/JoryHogeveen/view-admin-as/wiki/Installation#install-as-a-must-use-plugin).
+
+## 9. Why this plugin?
 I've created this at first for myself since I'm a developer and often need to see the outcome on roles which my clients use.
 
 So, when you are developing a plugin or theme that does anything with roles or capabilities you can use this plugin to easily check if everything works.
