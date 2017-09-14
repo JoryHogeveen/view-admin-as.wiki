@@ -4,7 +4,6 @@ Last updated for version 1.7.3
 ## Getting started:
 
 * [Installation](https://github.com/JoryHogeveen/view-admin-as/wiki/Installation)
-* [Compatibility & Integrations](https://github.com/JoryHogeveen/view-admin-as/wiki/Compatibility-&-Integrations)
 * [FAQ](https://github.com/JoryHogeveen/view-admin-as/wiki/FAQ)
 
 ## Documentation
@@ -14,6 +13,7 @@ Last updated for version 1.7.3
 * [Custom capabilities](https://github.com/JoryHogeveen/view-admin-as/wiki/Custom-capabilities)
 
 ## General info
+* [Compatibility & Integrations](https://github.com/JoryHogeveen/view-admin-as/wiki/Compatibility-&-Integrations)
 * [Complete changelog](https://github.com/JoryHogeveen/view-admin-as/wiki/Changelog)
 
 ### You can find me here:
