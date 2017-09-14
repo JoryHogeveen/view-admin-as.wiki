@@ -3,6 +3,7 @@ Last updated for version 1.7.3
 
 ## Getting started:
 
+* [Installation](https://github.com/JoryHogeveen/view-admin-as/wiki/Installation)
 * [Compatibility & Integrations](https://github.com/JoryHogeveen/view-admin-as/wiki/Compatibility-&-Integrations)
 * [Complete changelog](https://github.com/JoryHogeveen/view-admin-as/wiki/Changelog)
 * [FAQ](https://github.com/JoryHogeveen/view-admin-as/wiki/FAQ)
