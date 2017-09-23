@@ -12,6 +12,7 @@ This plugin will work with most other plugins but these are tested:
 - [User Roles and Capabilities](#user-roles-and-capabilities)
 - [User Role Editor](#user-role-editor) *(Pro version not verified)*
 - [User Switching](#user-switching) *(Not sure why you'd want this but yes, switch-ception is possible!)*
+- [WP Admin UI Customize 1.5.11+](#wp-admin-ui-customize)
 - [WPFront User Role Editor](#wpfront-user-role-editor)
 
 # Details:
@@ -86,6 +87,10 @@ _Note: Pro version not verified_
 ## User Switching
 https://wordpress.org/plugins/user-switching/  
 Not sure why you'd want this but yes, switch-ception is possible!
+
+## WP Admin UI Customize 1.5.11+
+https://wordpress.org/plugins/wp-admin-ui-customize/  
+VAA broke the admin bar editor due to form elements.
 
 ## WPFront User Role Editor
 https://wordpress.org/plugins/wpfront-user-role-editor/  
