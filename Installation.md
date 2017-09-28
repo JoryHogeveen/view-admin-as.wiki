@@ -16,3 +16,5 @@ This is a limitation of WordPress and probably won't change soon.
 **Example:**  
 All files dir: `/wp-content/mu-plugins/view-admin-as/...`  
 Main file dir: `/wp-content/mu-plugins/view-admin-as.php`  
+
+**Or add a plugins loader script in your `mu-plugins` folder: [Click here for an example](https://gist.github.com/JoryHogeveen/b91d144c9916df430c821fcd834a9667)**
