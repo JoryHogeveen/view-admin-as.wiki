@@ -19,6 +19,7 @@
 - [view_admin_as_default_user_settings_{ID}](#view_admin_as_default_user_settings_id)
 - [view_admin_as_allowed_user_settings_{ID}](#view_admin_as_allowed_user_settings_id)
 - [view_admin_as_toolbar_classes](#view_admin_as_toolbar_classes)
+- [vaa_admin_bar_priority](#vaa_admin_bar_priority)
 
 ***
 
@@ -307,6 +308,17 @@ Add classes to the VAA toolbar menu (front only)
 ```
 @param  array  $array  Empty array.
 @return array
+```
+
+***
+
+### `vaa_admin_bar_priority`
+**Since: 1.7.4**  
+Set the priority in which the adminbar root node is added.  
+```
+@param  int     $priority
+@param  string  $parent  The main VAA node parent.
+@return int
 ```
 
 ***
