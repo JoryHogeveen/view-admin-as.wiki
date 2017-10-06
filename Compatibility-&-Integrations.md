@@ -91,6 +91,8 @@ Not sure why you'd want this but yes, switch-ception is possible!
 ## WP Admin UI Customize 1.5.11+
 https://wordpress.org/plugins/wp-admin-ui-customize/  
 VAA broke the admin bar editor due to form elements.
+See: https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/1
+See: https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/2
 
 ## WPFront User Role Editor
 https://wordpress.org/plugins/wpfront-user-role-editor/  
