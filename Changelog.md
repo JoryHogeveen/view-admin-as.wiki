@@ -1,3 +1,21 @@
+## [1.7.4](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.4)
+
+*	**Feature:** Role defaults / Role manager: download export data as file + import from file. [#73](https://github.com/JoryHogeveen/view-admin-as/issues/73)
+*	**Enhancement:** Refresh page instead of redirect to home when switching to a site visitor on the frontend. [#76](https://github.com/JoryHogeveen/view-admin-as/issues/76)
+*	**Enhancement:** Role Manager: Refresh the page if a role is updated while active in the current view.
+*	**Enhancement:** jQuery selector performance.
+*	**Compatibility:** [WP 4.9 capabilities](https://make.wordpress.org/core/2017/10/15/improvements-for-roles-and-capabilities-in-4-9/).
+*	**Compatibility:** WP Admin UI Customize admin bar editor. [#40](https://github.com/JoryHogeveen/view-admin-as/issues/40) & [WAUC/#1](https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/1) & [WAUC/#2](https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/2)
+*	**Compatibility:** Fix issue with Restrict User Access. [RUA/#15](https://github.com/intoxstudio/restrict-user-access/issues/15)
+*	**Compatibility:** Fetch all capabilities from Yoast SEO (5.5+).
+*	**Compatibility:** Must-use plugin loader scripts.
+*	**UI:** The almighty View Admin As loader icon.
+*	**UI:** Full opacity when semi-transparent group nodes are opened.
+*	**UI:** Admin page links for Groups and Restrict User Access modules.
+*	**UI:** Resizable checkbox wrappers.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/75)
+
 ## [1.7.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.3)
 
 *	**Feature:** Role Manager: Import/Export roles. [#51](https://github.com/JoryHogeveen/view-admin-as/issues/51) & [PR #62](https://github.com/JoryHogeveen/view-admin-as/pull/62)
