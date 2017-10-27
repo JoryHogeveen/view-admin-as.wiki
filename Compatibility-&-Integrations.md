@@ -14,6 +14,7 @@ This plugin will work with most other plugins but these are tested:
 - [User Switching](#user-switching) *(Not sure why you'd want this but yes, switch-ception is possible!)*
 - [WP Admin UI Customize 1.5.11+](#wp-admin-ui-customize-1511)
 - [WPFront User Role Editor](#wpfront-user-role-editor)
+- [Yoast SEO](#yoast-seo)
 
 # Details:
 
@@ -99,3 +100,8 @@ https://wordpress.org/plugins/wpfront-user-role-editor/
 **since 1.6**  
 - [x] capability list (filter: `members_get_capabilities`)
 - [ ] capability groups (not possible)
+
+## Yoast SEO
+https://wordpress.org/plugins/wordpress-seo/  
+**since Yoast SEO v5.8**  
+- [x] capabilities (filter: `members_get_capabilities`)
