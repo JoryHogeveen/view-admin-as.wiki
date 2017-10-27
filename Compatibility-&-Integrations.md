@@ -101,7 +101,7 @@ https://wordpress.org/plugins/wpfront-user-role-editor/
 - [x] capability list (filter: `members_get_capabilities`)
 - [ ] capability groups (not possible)
 
-## Yoast SEO
+## Yoast SEO 5.8+
 https://wordpress.org/plugins/wordpress-seo/  
-**since Yoast SEO v5.8**  
+**since [WPSEO/#7937](https://github.com/Yoast/wordpress-seo/pull/7937)**  
 - [x] capabilities (filter: `members_get_capabilities`)
