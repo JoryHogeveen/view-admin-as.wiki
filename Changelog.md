@@ -1,11 +1,11 @@
 ## [1.7.4](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.4)
 
-*	**Feature:** Role defaults / Role manager: download export data as file + import from file. [#73](https://github.com/JoryHogeveen/view-admin-as/issues/73)
-*	**Enhancement:** Refresh page instead of redirect to home when switching to a site visitor on the frontend. [#76](https://github.com/JoryHogeveen/view-admin-as/issues/76)
+*	**Feature:** Role defaults / Role manager: download export data as file + import from file. #73
+*	**Enhancement:** Refresh page instead of redirect to home when switching to a site visitor on the frontend. #76
 *	**Enhancement:** Role Manager: Refresh the page if a role is updated while active in the current view.
 *	**Enhancement:** jQuery selector performance.
 *	**Compatibility:** [WP 4.9 capabilities](https://make.wordpress.org/core/2017/10/15/improvements-for-roles-and-capabilities-in-4-9/).
-*	**Compatibility:** WP Admin UI Customize admin bar editor. [#40](https://github.com/JoryHogeveen/view-admin-as/issues/40) & [WAUC/#1](https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/1) & [WAUC/#2](https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/2)
+*	**Compatibility:** WP Admin UI Customize admin bar editor. #40 & [WAUC/#1](https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/1) & [WAUC/#2](https://github.com/gqevu6bsiz/WP-Admin-UI-Customize-test/pull/2)
 *	**Compatibility:** Fix issue with Restrict User Access. [RUA/#15](https://github.com/intoxstudio/restrict-user-access/issues/15)
 *	**Compatibility:** Fetch all capabilities from Yoast SEO (5.5+).
 *	**Compatibility:** Must-use plugin loader scripts.
@@ -14,91 +14,91 @@
 *	**UI:** Admin page links for Groups and Restrict User Access modules.
 *	**UI:** Resizable checkbox wrappers.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/75)
+Detailed info: PR #75
 
 ## [1.7.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.3)
 
-*	**Feature:** Role Manager: Import/Export roles. [#51](https://github.com/JoryHogeveen/view-admin-as/issues/51) & [PR #62](https://github.com/JoryHogeveen/view-admin-as/pull/62)
-*	**Feature/Enhancement:** Option to disable super admin status when a view is active and modifies the current user. [#53](https://github.com/JoryHogeveen/view-admin-as/issues/53) & [PR #61](https://github.com/JoryHogeveen/view-admin-as/pull/61)
-*	**Enhancement:** Role Manager: Show custom capabilities that are not yet stored but used in an active caps view [#70](https://github.com/JoryHogeveen/view-admin-as/issues/70)
+*	**Feature:** Role Manager: Import/Export roles. #51 & PR #62
+*	**Feature/Enhancement:** Option to disable super admin status when a view is active and modifies the current user. #53 & PR #61
+*	**Enhancement:** Role Manager: Show custom capabilities that are not yet stored but used in an active caps view #70
 *	**Enhancement:** Prevent duplicate names when fetching capabilities from WP objects.
-*	**Enhancement:** Allow this plugin to be installed as a must-use plugin. [#71](https://github.com/JoryHogeveen/view-admin-as/issues/71)
+*	**Enhancement:** Allow this plugin to be installed as a must-use plugin. #71
 	*	More info: [Docs: Install as a must-use plugin](https://github.com/JoryHogeveen/view-admin-as#install-as-a-must-use-plugin) & [WP codex: mu-plugins](https://codex.wordpress.org/Must_Use_Plugins)
 *	**Enhancement:** Role Defaults: Enhance meta key comparison.
-*	**UI:** Option tooltips. [#67](https://github.com/JoryHogeveen/view-admin-as/issues/67)
+*	**UI:** Option tooltips. #67
 *	**UI:** Enhance full popup caps view.
 *	**Refactoring:** Fix base class name.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/68)
+Detailed info: PR #68
 
 ## [1.7.2](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.2)
 
-*	**Feature:** Integration with the "Groups" plugin. Introduces a new view type `groups` when this plugin is activated. [#11](https://github.com/JoryHogeveen/view-admin-as/issues/11)
-*	**Fix:** auto max height didn't work on frontend. [#55](https://github.com/JoryHogeveen/view-admin-as/issues/55)
-*	**Fix:** Role Manager used `boolval()` which is only available in PHP 5.5+. [#63](https://github.com/JoryHogeveen/view-admin-as/issues/63)
-*	**Fix:** `view_admin_as_superior_admins` filter was not working for single installations. [#65](https://github.com/JoryHogeveen/view-admin-as/issues/65)
-*	**Compatibility:** Allow other plugins to overwrite our `user_has_cap` filter by setting it's priority as first (large negative number). [#56](https://github.com/JoryHogeveen/view-admin-as/issues/56). Thanks to [@pbiron](https://github.com/pbiron) for the report.
-*	**Compatibility:** Run the `user_has_cap` filter in your `map_meta_cap` filter. [#56](https://github.com/JoryHogeveen/view-admin-as/issues/56)
-*	**Compatibility:** Add new network capabilities (WP 4.8) to the list. [#64](https://github.com/JoryHogeveen/view-admin-as/issues/64)
-*	**Enhancement:** Automatic JS handling for simple and more advanced options. [#60](https://github.com/JoryHogeveen/view-admin-as/issues/60)
+*	**Feature:** Integration with the "Groups" plugin. Introduces a new view type `groups` when this plugin is activated. #11
+*	**Fix:** auto max height didn't work on frontend. #55
+*	**Fix:** Role Manager used `boolval()` which is only available in PHP 5.5+. #63
+*	**Fix:** `view_admin_as_superior_admins` filter was not working for single installations. #65
+*	**Compatibility:** Allow other plugins to overwrite our `user_has_cap` filter by setting it's priority as first (large negative number). #56. Thanks to [@pbiron](https://github.com/pbiron) for the report.
+*	**Compatibility:** Run the `user_has_cap` filter in your `map_meta_cap` filter. #56
+*	**Compatibility:** Add new network capabilities (WP 4.8) to the list. #64
+*	**Enhancement:** Automatic JS handling for simple and more advanced options. #60
 *	**Enhancement:** Role defaults: Rename `all` wildcard to `__all__` to prevent a possible conflict with custom roles.
 *	**Enhancement:** Role defaults: Add recording indicator icon to the top level node when a role view is active.
 *	**Refactoring:** Move form logic to separate class and extend it (admin bar)
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/54) & [Groups integration PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/59)
+Detailed info: PR #54 & Groups integration PR #59
 
 ## [1.7.1](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.1)
 
-*	**Feature:** Module Role Manager: Rename roles. [#47](https://github.com/JoryHogeveen/view-admin-as/issues/47)
+*	**Feature:** Module Role Manager: Rename roles. #47
 *	**Enhancement:** Improve fetching available capabilities for a super admin. It now also checks for registered custom post type and taxonomy capabilities and more other plugins.
 *	**Compatibility:** Also use the `user_has_cap` filter besides `map_meta_cap` to further improve capability and role view compatibility.
-*	**UI:** Add submenu scrollbar when there are too much users under a role. [#49](https://github.com/JoryHogeveen/view-admin-as/issues/49)
+*	**UI:** Add submenu scrollbar when there are too much users under a role. #49
 *	**UI:** Module Role Manager: Show original role name for reference.
 *	**Accessibility:** Fix tabindex for some nodes that have form elements.
 *	**Updated:** Screenshots.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/48)
+Detailed info: PR #48
 
 ## [1.7](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7)
-*	**Feature:** New module Role manager. Add, edit and/or remove roles and grant or deny them capabilities. [#43](https://github.com/JoryHogeveen/view-admin-as/issues/43)
-*	**Feature:** Module Role Defaults: Added the option to copy defaults from one role to another (or multiple). [#44](https://github.com/JoryHogeveen/view-admin-as/issues/44)
-*	**Enhancement/UI:** Enable and Improve responsive styles/a11y. [#16](https://github.com/JoryHogeveen/view-admin-as/issues/16)
+*	**Feature:** New module Role manager. Add, edit and/or remove roles and grant or deny them capabilities. #43
+*	**Feature:** Module Role Defaults: Added the option to copy defaults from one role to another (or multiple). #44
+*	**Enhancement/UI:** Enable and Improve responsive styles/a11y. #16
 *	**Enhancement/UI:** Improved the autoHeight calculation (submenu and popup).
-*	**Enhancement:** View combinations now working in code (No UI). [#18](https://github.com/JoryHogeveen/view-admin-as/issues/18)
+*	**Enhancement:** View combinations now working in code (No UI). #18
 *	**Enhancement:** Major code refactoring for better standards en easier development.
-*	**Maintenance:** Validated compatibility with "Restrict User Access" (RUA) plugin v0.14. [#31](https://github.com/JoryHogeveen/view-admin-as/issues/31)
+*	**Maintenance:** Validated compatibility with "Restrict User Access" (RUA) plugin v0.14. #31
 *	**Compatibility:** Tested with WordPress 4.8 (alpha) and requires WordPress 4.1 or higher (was 3.5).
 *	**Fix:** Fixed all major [CodeClimate](https://codeclimate.com/github/JoryHogeveen/view-admin-as) issues. All green now!
 *	**Updated:** [Wiki (documentation)](https://github.com/JoryHogeveen/view-admin-as/wiki).
 *	**Updated/Added:** Screenshots & Banners.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/42)
+Detailed info: PR #42
 
 ## [1.6.4](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.4)
 
-*	**Feature:** Integration with the "Restrict User Access" (RUA) plugin. Introduces a new view type "access levels" when this plugin is activated. [#31](https://github.com/JoryHogeveen/view-admin-as/issues/31)
-*	**Enhancement:** Improve compatibility with plugins that use the current user object. Related: [#32](https://github.com/JoryHogeveen/view-admin-as/issues/32)
+*	**Feature:** Integration with the "Restrict User Access" (RUA) plugin. Introduces a new view type "access levels" when this plugin is activated. #31
+*	**Enhancement:** Improve compatibility with plugins that use the current user object. Related: #32
 *	**Enhancement:** Improve compatibility with plugins that use the role objects.
 *	**Enhancement:** Redirect to homepage when selecting the visitor view.
 *	**Enhancement:** Integrate with the capability groups in plugin "User Role Editor".
-*	**Fix:** Started to use CodeClimate for style checks + applied fixes. [#37](https://github.com/JoryHogeveen/view-admin-as/issues/37)
+*	**Fix:** Started to use CodeClimate for style checks + applied fixes. #37
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/36) & [RUA integration PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/34)
+Detailed info: PR #36 & RUA integration PR #34
 
 ## [1.6.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.3)
 
-*	**Feature:** Meta sync manager UI for the role defaults module. [#28](https://github.com/JoryHogeveen/view-admin-as/issues/28)
-*	**Feature:** Multiple import methods for the role defaults module. [#27](https://github.com/JoryHogeveen/view-admin-as/issues/27)
-*	**Enhancement:** Also update the current user object's capabilities and roles to improve support for other plugins. [#32](https://github.com/JoryHogeveen/view-admin-as/issues/32)
+*	**Feature:** Meta sync manager UI for the role defaults module. #28
+*	**Feature:** Multiple import methods for the role defaults module. #27
+*	**Enhancement:** Also update the current user object's capabilities and roles to improve support for other plugins. #32
 *	Other minor improvements.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/29)
+Detailed info: PR #29
 
 ## [1.6.2](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.2)
 
-*	**Feature:** A new view! You can now see your site as an unregistered visitor (no need to switch browsers). [#14](https://github.com/JoryHogeveen/view-admin-as/issues/14)
-*	**Enhancement:** Reduced queries for getting the available users to **1**! *Performance improvement to the native WP function `get_users()` (with fallback if needed)*. [#24](https://github.com/JoryHogeveen/view-admin-as/issues/24)
-*	**Enhancement:** Add all existing roles that have defaults to the clear list even if they have been removed from WP. [#22](https://github.com/JoryHogeveen/view-admin-as/issues/22)
+*	**Feature:** A new view! You can now see your site as an unregistered visitor (no need to switch browsers). #14
+*	**Enhancement:** Reduced queries for getting the available users to **1**! *Performance improvement to the native WP function `get_users()` (with fallback if needed)*. #24
+*	**Enhancement:** Add all existing roles that have defaults to the clear list even if they have been removed from WP. #22
 *	**Enhancement:** Enable the current view as a capability filter.
 *	**Enhancement:** Highlight the view capabilities in the capability menu.
 *	**Enhancement:** Pass view data as JSON *(enhances compatibility with weird capability identifiers since WP doesn’t escape these so it could contain special characters)*.
@@ -107,30 +107,30 @@ Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull
 *	**Fix:** Improve capability view handling.
 *	Other minor fixes.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/23)
+Detailed info: PR #23
 
 ## [1.6.1](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6.1)
 
-*	**Feature:** Freeze locale, force your own locale setting over that of a selected view. (Requires WP 4.7). [#21](https://github.com/JoryHogeveen/view-admin-as/issues/21)
+*	**Feature:** Freeze locale, force your own locale setting over that of a selected view. (Requires WP 4.7). #21
 *	**Enhancement:** Added a11y keyboard tab indexes.
-*	**Fix:** Reloading when anchor tags are set in the url. [#17](https://github.com/JoryHogeveen/view-admin-as/issues/17)
+*	**Fix:** Reloading when anchor tags are set in the url. #17
 *	Other minor fixes.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/20)
+Detailed info: PR #20
 
 ## [1.6](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.6)
 
-*	**Feature:** Lock meta boxes. [#9](https://github.com/JoryHogeveen/view-admin-as/issues/9)
-*	**Feature:** View as links in user management page. [#12](https://github.com/JoryHogeveen/view-admin-as/issues/12)
-*	**Enhancement:** Better admin bar handling when set to hidden by user. [#4](https://github.com/JoryHogeveen/view-admin-as/issues/4)
+*	**Feature:** Lock meta boxes. #9
+*	**Feature:** View as links in user management page. #12
+*	**Enhancement:** Better admin bar handling when set to hidden by user. #4
 	*	Also adds an option to hide/show our toolbar when now view is selected and the admin bar is not shown.
-*	**Enhancement:** Better handling for permission errors. [#10](https://github.com/JoryHogeveen/view-admin-as/issues/10)
+*	**Enhancement:** Better handling for permission errors. #10
 *	**Compatibility:** Show our custom capabilities on role manage plugins like Members.
 *	**Compatibility:** PHP 5.2 (WP minimum).
 *	**Fix:** Occasional issues with enabling the Role Defaults module.
 *	**Refactor:** Multiple classes for more flexibility in future development.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/8)
+Detailed info: PR #8
 
 ## [1.5.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.5.3)
 
@@ -142,7 +142,7 @@ Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull
 *	**UI:** Fix icon sizes across browsers.
 *	**Compatibility:** Tested for WordPress 4.6.
 
-Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/6)
+Detailed info: PR #6
 
 ## 1.5.2.1
 *	**Fix:** minor bug with displaying role names.
