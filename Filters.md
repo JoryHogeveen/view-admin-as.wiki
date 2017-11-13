@@ -364,7 +364,7 @@ This filter is hooked after the initial parsing of view titles. See [`vaa_admin_
 ### `vaa_admin_bar_caps_do_title_submenu`
 **Since: 1.7.5**  
 Whether the capability manager should be loaded as a submenu from the title element or as a separate node below the title.  
-Default: `true`.
+Default: `true`  
 Useful if you have a plugin that adds another sub-node below the capability title.
 ```
 @param  bool  $do_title_submenu
