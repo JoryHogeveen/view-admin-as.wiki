@@ -325,7 +325,7 @@ Set the priority in which the adminbar root node is added.
 ***
 
 ### `vaa_admin_bar_title`
-_**Since: 1.6**  As `vaa_admin_as_viewing_as_title` (deprecated)_
+_**Since: 1.6**  As `vaa_admin_as_viewing_as_title` (deprecated)_  
 **Since: 1.8**  Array type parameters.  
 Filter the title to show when a view is applied.
 ```
