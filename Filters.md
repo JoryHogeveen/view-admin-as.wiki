@@ -338,7 +338,7 @@ Filter the title to show when a view is applied.
 
 ### `vaa_admin_bar_title`
 **Since: 1.6**  
-**Since  1.7.5**  Renamed from `vaa_admin_bar_viewing_as_title`.  
+**Since: 1.7.5**  Renamed from `vaa_admin_bar_viewing_as_title`.  
 Filter the title to show when a view is applied.
 This filter is hooked after the initial parsing of view titles. See [`vaa_admin_bar_view_titles`](#vaa_admin_bar_view_titles).
 ```
