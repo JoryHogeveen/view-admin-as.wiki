@@ -20,6 +20,7 @@
 - [`view_admin_as_allowed_user_settings_{ID}`](#view_admin_as_allowed_user_settings_id)
 - [`view_admin_as_toolbar_classes`](#view_admin_as_toolbar_classes)
 - [`vaa_admin_bar_priority`](#vaa_admin_bar_priority)
+- [`vaa_admin_bar_view_titles`](#vaa_admin_bar_view_titles)
 - [`vaa_admin_bar_title`](#vaa_admin_bar_title)
 
 ***
@@ -324,14 +325,26 @@ Set the priority in which the adminbar root node is added.
 
 ***
 
-### `vaa_admin_bar_title`
-_**Since: 1.6**  As `vaa_admin_as_viewing_as_title` (deprecated)_  
-**Since: 1.8**  Array type parameters.  
+### `vaa_admin_bar_view_titles`
+**Since: 1.7.5**  
 Filter the title to show when a view is applied.
 ```
-@param  string|array  $title   The current title.
-@param  array         $view    The view data.
-@return string|array
+@param  array  $title   The current title(s).
+@param  array  $view    The view data.
+@return array
+```
+
+***
+
+### `vaa_admin_bar_title`
+**Since: 1.6**  
+**Since  1.7.5**  Renamed from `vaa_admin_bar_viewing_as_title`.  
+Filter the title to show when a view is applied.
+This filter is hooked after the initial parsing of view titles. See [`vaa_admin_bar_view_titles`](#vaa_admin_bar_view_titles).
+```
+@param  string  $title   The current title.
+@param  array   $view    The view data.
+@return string
 ```
 
 ***
