@@ -20,6 +20,7 @@
 - [`view_admin_as_allowed_user_settings_{ID}`](#view_admin_as_allowed_user_settings_id)
 - [`view_admin_as_toolbar_classes`](#view_admin_as_toolbar_classes)
 - [`vaa_admin_bar_priority`](#vaa_admin_bar_priority)
+- [`vaa_admin_bar_title`](#vaa_admin_bar_title)
 
 ***
 
@@ -319,6 +320,19 @@ Set the priority in which the adminbar root node is added.
 @param  int     $priority
 @param  string  $parent  The main VAA node parent.
 @return int
+```
+
+***
+
+### `vaa_admin_bar_title`
+**Since: 1.6**  
+**Since: 1.7.5**  Renamed from `vaa_admin_bar_viewing_as_title`.
+**Since: 1.8**    Array type parameters.
+Filter the title to show when a view is applied.
+```
+@param  string|array  $title   The current title.
+@param  array         $view    The view data.
+@return string|array
 ```
 
 ***
