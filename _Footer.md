@@ -1,1 +1,1 @@
-![View Admin As](https://ps.w.org/view-admin-as/assets/banner-772x250.png)
+![View Admin As](https://raw.githubusercontent.com/JoryHogeveen/view-admin-as/master/.github/assets/banner-772x250.jpg)
