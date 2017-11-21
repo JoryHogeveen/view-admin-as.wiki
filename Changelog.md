@@ -1,3 +1,14 @@
+## [1.7.5](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.5)
+
+*	**Feature:** Language switcher. [#81](https://github.com/JoryHogeveen/view-admin-as/issues/81)
+*	**Enhancement:** Store options network wide instead of per blog/site if network/multisite is enabled.
+*	**Enhancement:** Action links (no-JS) on frontend.
+*	**Enhancement:** Add filter `view_admin_as_freeze_locale` to overwrite user setting.
+*	**Fix:** JavaScript init on frontend.
+*	**UI:** Various minor enhancements.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/82)
+
 ## [1.7.4](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.7.4)
 
 *	**Feature:** Role defaults / Role manager: download export data as file + import from file. [#73](https://github.com/JoryHogeveen/view-admin-as/issues/73)
