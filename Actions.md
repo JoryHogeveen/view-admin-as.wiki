@@ -84,7 +84,7 @@ Fired after main changes to the current/selected user is finished, hook used for
 All admin bar actions can be used like the regular `admin_bar_menu` hook and have 3 parameters:  
 ```
 @param  object  WP_Admin_Bar.
-@param  string  Current root item.
+@param  string  Current root/parent item.
 @param  string  Main VAA root item (can be the same as the current root).
 ```
 
