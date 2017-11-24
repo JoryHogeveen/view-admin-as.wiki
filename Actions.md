@@ -7,7 +7,7 @@
   - [`vaa_view_admin_as_modify_user`](#vaa_view_admin_as_modify_user) - Run if the view data triggers user modifications (caps, roles, ...).
 - [`vaa_view_admin_as_init`](#vaa_view_admin_as_init)
   - [`vaa_toolbar_menu`](#vaa_toolbar_menu) - Only run if the default WP Admin Bar isn't shown.
-  - [Admin bar actions](#admin_bar)
+  - [Admin bar actions](#admin-bar)
 
 ***
 
