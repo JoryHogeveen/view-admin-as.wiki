@@ -4,7 +4,7 @@
 
 ### `vaa_view_admin_as_init`
 **Since: 1.5**  
-Runs after the main class is initialized and run.
+Runs after the main class is initialized and run. This action is only fired when the user is validated and has access to the plugin. It should be used by any functionality that requires user access validation.
 ```
 @param  VAA_View_Admin_As  $this  The main View Admin As object.
 ```
