@@ -3,8 +3,8 @@
 ## Action order
 - [`vaa_view_admin_as_modules_loaded`](#vaa_view_admin_as_modules_loaded)
 - [`vaa_view_admin_as_db_update`](#vaa_view_admin_as_db_update) - Only run if the DB version is lower than the current plugin version.
-- [`vaa_view_admin_as_do_view`](#vaa_view_admin_as_do_view)
-  - [`vaa_view_admin_as_modify_user`](#vaa_view_admin_as_modify_user)
+- [`vaa_view_admin_as_do_view`](#vaa_view_admin_as_do_view) - Run if view data is found.
+  - [`vaa_view_admin_as_modify_user`](#vaa_view_admin_as_modify_user) - Run if the view data triggers user modifications (caps, roles, ...).
 - [`vaa_view_admin_as_init`](#vaa_view_admin_as_init)
   - [`vaa_toolbar_menu`](#vaa_toolbar_menu) - Only run if the default WP Admin Bar isn't shown.
   - [Admin bar actions](#admin_bar)
