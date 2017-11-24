@@ -1,5 +1,14 @@
 - [Click here for Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters)
 
+## Action order
+- [`vaa_view_admin_as_modules_loaded`](#vaa_view_admin_as_modules_loaded)
+- [`vaa_view_admin_as_db_update`](#vaa_view_admin_as_db_update) - Only run if the DB version is lower than the current plugin version.
+- [`vaa_view_admin_as_do_view`](#vaa_view_admin_as_do_view)
+  - [`vaa_view_admin_as_modify_user`](#vaa_view_admin_as_modify_user)
+- [`vaa_view_admin_as_init`](#vaa_view_admin_as_init)
+  - [`vaa_toolbar_menu`](#vaa_toolbar_menu) - Only run if the default WP Admin Bar isn't shown.
+  - [Admin bar actions](#admin_bar)
+
 ***
 
 ### `vaa_view_admin_as_init`
@@ -53,13 +62,15 @@ Fired after main changes to the current/selected user is finished, hook used for
 ## Admin bar
 **Since: 1.5**  
 
-* `vaa_admin_bar_menu` Add items to the VAA admin bar node
 * `vaa_admin_bar_menu_before` Add items at the beginning of the VAA admin bar node
+* `vaa_admin_bar_menu` Add items to the VAA admin bar node
 * `vaa_admin_bar_info_before` Add items at the beginning of the info group
 * `vaa_admin_bar_info_after` Add items at the end of the info group
 * `vaa_admin_bar_settings_before` Add items at the beginning of the settings group
 * `vaa_admin_bar_settings_after` Add items at the end of the settings group
 * `vaa_admin_bar_modules` Add items to the modules group
+* `vaa_admin_bar_languages_before` Add items at the beginning of the languages group
+* `vaa_admin_bar_languages_after` Add items at the end of the languages group
 * `vaa_admin_bar_caps_before` Add items at the beginning of the capabilities group
 * `vaa_admin_bar_caps_manager_before` Add items at the before of the caps selection options
 * `vaa_admin_bar_caps_actions_before` Add items at the before of the caps actions
@@ -69,8 +80,6 @@ Fired after main changes to the current/selected user is finished, hook used for
 * `vaa_admin_bar_roles_after` Add items at the end of the roles group
 * `vaa_admin_bar_users_before` Add items at the beginning of the users group
 * `vaa_admin_bar_users_after` Add items at the end of the users group
-* `vaa_admin_bar_languages_before` Add items at the beginning of the languages group
-* `vaa_admin_bar_languages_after` Add items at the end of the languages group
 
 All admin bar actions can be used like the regular `admin_bar_menu` hook and have 3 parameters:  
 ```
