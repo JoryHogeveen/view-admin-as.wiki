@@ -19,7 +19,9 @@ Fired after main update is finished, hook used to update modules.
 
 ### `vaa_view_admin_as_modules_loaded`
 **Since: 1.6.2**  
-Modules loaded. Hook is used for other modules related to View Admin As.
+Modules loaded. Hook is used for other modules related to View Admin As.  
+This hook is run _before_ `vaa_view_admin_as_init` and any user validation.  
+**Do not use this hook for functionality that should only be enabled for a validated user.**
 ```
 @param  VAA_View_Admin_As  $this  The main View Admin As object.
 ```
