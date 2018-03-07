@@ -23,6 +23,8 @@
 - [`view_admin_as_freeze_locale`](#view_admin_as_freeze_locale)
 - [`vaa_admin_bar_view_titles`](#vaa_admin_bar_view_titles)
 - [`vaa_admin_bar_title`](#vaa_admin_bar_title)
+- [`vaa_admin_bar_view_title_{TYPE}`](#vaa_admin_bar_view_title_type)
+- [`vaa_admin_bar_view_title_user_show_roles`](#vaa_admin_bar_view_title_user_show_roles)
 - [`vaa_admin_bar_caps_do_title_submenu`](#vaa_admin_bar_caps_do_title_submenu)
 
 ***
@@ -357,6 +359,29 @@ This filter is hooked after the initial parsing of view titles. See [`vaa_admin_
 @param  string  $title   The current title.
 @param  array   $view    The view data.
 @return string
+```
+
+***
+
+### `vaa_admin_bar_view_title_{TYPE}`
+**Since: 1.8**  
+Change the display title for view type nodes..
+```
+@param  string  $title  The default view title. (Example: WP_User->display_name for the user view type)
+@param  mixed   $view   The view type value. (Example: WP_User for the user view type).
+@return array
+```
+
+***
+
+### `vaa_admin_bar_view_title_user_show_roles`
+**Since: 1.8**  
+Add the user roles to the user title?
+Only available if users are not grouped under their roles.
+```
+@param  bool      $true  True by default.
+@param  \WP_User  $user  The user object.
+@return bool
 ```
 
 ***
