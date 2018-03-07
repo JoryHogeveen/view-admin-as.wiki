@@ -3,6 +3,7 @@
 ## Action order
 - [`vaa_view_admin_as_modules_loaded`](#vaa_view_admin_as_modules_loaded)
 - [`vaa_view_admin_as_db_update`](#vaa_view_admin_as_db_update) - Only run if the DB version is lower than the current plugin version.
+- [`vaa_view_admin_as_pre_init`](#vaa_view_admin_as_pre_init)
 - [`vaa_view_admin_as_do_view`](#vaa_view_admin_as_do_view) - Run if view data is found.
   - [`vaa_view_admin_as_modify_user`](#vaa_view_admin_as_modify_user) - Run if the view data triggers user modifications (caps, roles, ...).
 - [`vaa_view_admin_as_init`](#vaa_view_admin_as_init)
@@ -11,9 +12,11 @@
 
 ***
 
-### `vaa_view_admin_as_init`
-**Since: 1.5**  
-Runs after the main class is initialized and run. This action is only fired when the user is validated and has access to the plugin. It should be used by any functionality that requires user access validation.
+### `vaa_view_admin_as_modules_loaded`
+**Since: 1.6.2**  
+Modules loaded. Hook is used for other modules related to View Admin As.  
+This hook is run _before_ `vaa_view_admin_as_init` and any user validation.  
+**Do not use this hook for functionality that should only be enabled for a validated user.**
 ```
 @param  VAA_View_Admin_As  $this  The main View Admin As object.
 ```
@@ -26,11 +29,9 @@ Fired after main update is finished, hook used to update modules.
 
 ***
 
-### `vaa_view_admin_as_modules_loaded`
-**Since: 1.6.2**  
-Modules loaded. Hook is used for other modules related to View Admin As.  
-This hook is run _before_ `vaa_view_admin_as_init` and any user validation.  
-**Do not use this hook for functionality that should only be enabled for a validated user.**
+### `vaa_view_admin_as_pre_init`
+**Since: 1.8**  
+Runs after the update and compatibility strings are initialized but before any views are applied. This action is only fired when the user is validated and has access to the plugin. It should only be used by any functionality that requires user access validation but needs to initialize functionality before any views are applied. It is also used by the VAA core view types.
 ```
 @param  VAA_View_Admin_As  $this  The main View Admin As object.
 ```
@@ -55,6 +56,15 @@ Fired after main changes to the current/selected user is finished, hook used for
 ```
 @param  WP_User  $user        The modified user object.
 @param  bool     $accessible  Are the needed WP_User properties and methods accessible?
+```
+
+***
+
+### `vaa_view_admin_as_init`
+**Since: 1.5**  
+Runs after the main class is initialized and run. This action is only fired when the user is validated and has access to the plugin. It should be used by any functionality that requires user access validation.
+```
+@param  VAA_View_Admin_As  $this  The main View Admin As object.
 ```
 
 ***
