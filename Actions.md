@@ -8,7 +8,7 @@
   - [`vaa_view_admin_as_do_view`](#vaa_view_admin_as_do_view) - Run if view data is found.
     - [`vaa_view_admin_as_modify_user`](#vaa_view_admin_as_modify_user) - Run if the view data triggers user modifications (caps, roles, ...).
   - [`vaa_view_admin_as_init`](#vaa_view_admin_as_init)
-- `wp_loaded` - priority: 10
+- `wp_footer`||`customize_controls_print_footer_scripts` - priority: 100
   - [`vaa_toolbar_menu`](#vaa_toolbar_menu) - Only run if the default WP Admin Bar isn't shown.
 - `admin_bar_menu`||`vaa_toolbar_menu` - priority: [`vaa_admin_bar_priority`](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters#vaa_admin_bar_priority)
   - [Admin bar actions](#admin-bar)
