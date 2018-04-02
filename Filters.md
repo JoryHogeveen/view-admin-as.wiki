@@ -2,6 +2,10 @@
 
 ***
 
+_**Note!** A lot of functionality on this plugin is hooked into the `plugins_loaded` action. For this reason your theme functions aren't loaded yet! Please create a plugin (or must-use plugin) to use most of these filters._
+
+***
+
 - [`view_admin_as_role_defaults_meta`](#view_admin_as_role_defaults_meta)
 - [`view_admin_as_superior_admins`](#view_admin_as_superior_admins)
 - [`view_admin_as_view_expiration`](#view_admin_as_view_expiration)
