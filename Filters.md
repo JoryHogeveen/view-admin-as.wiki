@@ -8,6 +8,7 @@ _**Note!** A lot of functionality on this plugin is hooked into the `plugins_loa
 
 - [`view_admin_as_role_defaults_meta`](#view_admin_as_role_defaults_meta)
 - [`view_admin_as_superior_admins`](#view_admin_as_superior_admins)
+- [`view_admin_as_full_access_capabilities`](#view_admin_as_full_access_capabilities)
 - [`view_admin_as_view_expiration`](#view_admin_as_view_expiration)
 - [`view_admin_as_view_types`](#view_admin_as_view_types)
 - [`view_admin_as_validate_view_data_{TYPE}`](#view_admin_as_validate_view_data_type)
@@ -125,6 +126,20 @@ Gist snippet example: https://gist.github.com/JoryHogeveen/256292fc4bf87d69c0ba5
 
 ***
 
+### `view_admin_as_full_access_capabilities`
+**Since: 1.8**  
+Filter the capabilities required to gain full access to this plugin.  
+Default: `edit_users` & `delete_plugins`  
+```
+@param  array     $caps  The default capabilities.
+@param  \WP_User  $user  The user that is being validated.
+@return array
+```
+* Single site only!
+* `is_super_admin()` is always checked!
+
+***
+
 ### `view_admin_as_view_expiration`
 **Since: 1.6.2**  
 Change expiration time for view meta  
@@ -225,7 +240,7 @@ Get all capabilities (also checks for other known plugins)
 
 ### `view_admin_as_add_capabilities`  
 *(previously: `_vaa_add_capabilities`)*  
-NOTE: ONLY add capabilities used by this plugin!  
+_NOTE: ONLY add capabilities used by this plugin!_  
 
 **Since: 1.5**  
 **Since: 1.6.3** Changed to `view_admin_as_add_capabilities`  
