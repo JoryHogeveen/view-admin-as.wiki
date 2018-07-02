@@ -10,7 +10,6 @@ _**Note!** A lot of functionality on this plugin is hooked into the `plugins_loa
 - [`view_admin_as_superior_admins`](#view_admin_as_superior_admins)
 - [`view_admin_as_full_access_capabilities`](#view_admin_as_full_access_capabilities)
 - [`view_admin_as_view_expiration`](#view_admin_as_view_expiration)
-- [`view_admin_as_view_types`](#view_admin_as_view_types)
 - [`view_admin_as_validate_view_data_{TYPE}`](#view_admin_as_validate_view_data_type)
 - [`view_admin_as_handle_ajax_{KEY}`](#view_admin_as_handle_ajax_key)
 - [`view_admin_as_update_view_{KEY}`](#view_admin_as_update_view_key)
@@ -32,6 +31,8 @@ _**Note!** A lot of functionality on this plugin is hooked into the `plugins_loa
 - [`vaa_admin_bar_view_title_{TYPE}`](#vaa_admin_bar_view_title_type)
 - [`vaa_admin_bar_view_title_user_show_roles`](#vaa_admin_bar_view_title_user_show_roles)
 - [`vaa_admin_bar_caps_do_title_submenu`](#vaa_admin_bar_caps_do_title_submenu)
+- [`Deprecated`](#deprecated):
+  - [`view_admin_as_view_types`](#view_admin_as_view_types) _1.8_
 
 ***
 
@@ -149,21 +150,6 @@ Change expiration time for view meta
 ```
 * You can set it to `1` to always clear everything after login
 * `0` will be overwritten!
-
-***
-
-### `view_admin_as_view_types`
-**Since: 1.6.2**  
-Add basic view types for automated use in JS and view data validation
-```
-@param  array of strings (view types)
-@return array of strings (view types)
-```
-* Menu items require the class `vaa-{TYPE}-item` (through the `add_node()` meta key)
-* Menu items require the `rel` attribute for the view data to be send (string or numeric)
-* Menu items require the `href` attribute (the node needs to be an `<a>` element).
-* See: `VAA_API::get_vaa_action_link()`
-* See: `VAA_View_Admin_As_Admin_Bar::do_view_title()`
 
 ***
 
@@ -427,3 +413,20 @@ Useful if you have a plugin that adds another sub-node below the capability titl
 ```
 
 ***
+
+## Deprecated
+
+***
+
+### `view_admin_as_view_types` **DEPRECATED: 1.8**
+**Since: 1.6.2**  
+Add basic view types for automated use in JS and view data validation
+```
+@param  array of strings (view types)
+@return array of strings (view types)
+```
+* Menu items require the class `vaa-{TYPE}-item` (through the `add_node()` meta key)
+* Menu items require the `rel` attribute for the view data to be send (string or numeric)
+* Menu items require the `href` attribute (the node needs to be an `<a>` element).
+* See: `VAA_API::get_vaa_action_link()`
+* See: `VAA_View_Admin_As_Admin_Bar::do_view_title()`
