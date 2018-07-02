@@ -418,8 +418,9 @@ Useful if you have a plugin that adds another sub-node below the capability titl
 
 ***
 
-### `view_admin_as_view_types` **DEPRECATED: 1.8**
+### `view_admin_as_view_types`
 **Since: 1.6.2**  
+**Deprecated since: 1.8**  
 Add basic view types for automated use in JS and view data validation
 ```
 @param  array of strings (view types)
