@@ -31,8 +31,9 @@ _**Note!** A lot of functionality on this plugin is hooked into the `plugins_loa
 - [`vaa_admin_bar_view_title_{TYPE}`](#vaa_admin_bar_view_title_type)
 - [`vaa_admin_bar_view_title_user_show_roles`](#vaa_admin_bar_view_title_user_show_roles)
 - [`vaa_admin_bar_caps_do_title_submenu`](#vaa_admin_bar_caps_do_title_submenu)
-- [`Deprecated`](#deprecated):
-  - [`view_admin_as_view_types`](#view_admin_as_view_types) _1.8_
+
+[**Deprecated**](#deprecated):
+- [`view_admin_as_view_types`](#view_admin_as_view_types) _1.8_
 
 ***
 
