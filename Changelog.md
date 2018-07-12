@@ -1,3 +1,14 @@
+## [1.8.1](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.1)
+
+*	**Feature:** Support searching users by multiple user columns like email, url, etc. [#95](https://github.com/JoryHogeveen/view-admin-as/issues/95)
+*	**Feature:** User setting to force AJAX search for users. [#96](https://github.com/JoryHogeveen/view-admin-as/issues/96)
+*	**Feature:** New filter: `view_admin_as_user_ajax_search` to force AJAX search for user at all times.
+*	**Fix:** Prevent "form changed" popup which showed in various pages. [#93](https://github.com/JoryHogeveen/view-admin-as/issues/93)
+*	**Enhancement:** Improve Pods Framework compatibility when in a view.
+*	**Enhancement:** Improve getting view data on load.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/94)
+
 ## [1.8](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8)
 
 *	**Feature:** View combinations UI. [#18](https://github.com/JoryHogeveen/view-admin-as/issues/18)
