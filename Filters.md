@@ -31,6 +31,7 @@ _**Note!** A lot of functionality on this plugin is hooked into the `plugins_loa
 - [`vaa_admin_bar_view_title_{TYPE}`](#vaa_admin_bar_view_title_type)
 - [`vaa_admin_bar_view_title_user_show_roles`](#vaa_admin_bar_view_title_user_show_roles)
 - [`vaa_admin_bar_caps_do_title_submenu`](#vaa_admin_bar_caps_do_title_submenu)
+- [`view_admin_as_{TYPE}_ajax_search`](#view_admin_as_type_ajax_search)
 
 [**Deprecated**](#deprecated):
 - [`view_admin_as_view_types`](#view_admin_as_view_types) _1.8_
@@ -408,6 +409,18 @@ Only available if users are not grouped under their roles.
 Whether the capability manager should be loaded as a submenu from the title element or as a separate node below the title.  
 Default: `true`  
 Useful if you have a plugin that adds another sub-node below the capability title.
+```
+@param  bool  $do_title_submenu
+@return bool
+```
+
+***
+
+### `view_admin_as_{TYPE}_ajax_search`
+**Since: 1.8.1**  
+Force AJAX search for view types at all times.  
+_Note: Currently only available for user views (`view_admin_as_user_ajax_search`)_  
+Default: `false`  
 ```
 @param  bool  $do_title_submenu
 @return bool
