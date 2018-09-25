@@ -24,8 +24,9 @@ And if even that doesn't work just add "?reset-view" in the address bar and you'
 
 Example: http://www.your.domain/wp-admin/?reset-view
 
-## 4. How does the Role Defaults module work?
-[Click here for the documentation!](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Defaults)
+## 4. How do the Role Defaults and Role Manager modules work?
+* [Click here for Role Defaults documentation!](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Defaults)
+* [Click here for Role Manager documentation!](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Manager)
 
 ## 5. I can't find a user!
 Could it be that this user is an equal user to your's? Example: you are both Admins?
