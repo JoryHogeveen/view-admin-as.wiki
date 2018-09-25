@@ -1,3 +1,12 @@
+## Overview/Featured
+- Set default screen settings for roles
+- Apply defaults to a user
+- Apply defaults to all users of a role
+- Apply defaults when registering a new user (in a multisite this is done when a user is added to its first blog)
+- Copy defaults from one role to another (or multiple)
+- Import/Export role defaults, can also download (and upload) setting files
+- Disable the “screen settings” option and/or lock the meta boxes for all users that don’t have access to this plugin
+
 This module can be used to configure default user settings like:
 
 - Screen settings
