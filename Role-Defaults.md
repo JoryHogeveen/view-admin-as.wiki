@@ -18,7 +18,7 @@ This module can be used to configure default user settings like:
 
 Each role can have it's own default settings. These settings can then be applied to existing and new users.
 
-## How to create default settings per role
+## How to create default settings for roles
 
 To store ("record") these changes you need to go to a role view. After selecting a role to view as you'll notice an extra icon that appears on this plugin's top-bar.
 This means that all changes you make at that point to screen settings etc. will be stored as default settings into the selected role.
