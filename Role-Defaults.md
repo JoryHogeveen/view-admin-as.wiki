@@ -42,9 +42,3 @@ There are two standard options:
 
 It's also possible to automatically apply defaults to new users. Once this option is selected each new user to a site will automatically have the default settings of it's role applied.
 _Note: Since these settings are global, if you are in a multisite this only happens the **first time** a user is added to a blog._
-
-## Other features
-
-- "Disable screen options": Hide the screen options for all users who can't access role defaults.
-- "Lock meta boxes": Lock meta box order and locations for all users who can't access role defaults.
-- Import/Export/Remove role defaults
