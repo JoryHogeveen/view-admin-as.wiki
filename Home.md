@@ -5,6 +5,7 @@ Last updated for version 1.8.1
 
 * [Installation](https://github.com/JoryHogeveen/view-admin-as/wiki/Installation)
 * [FAQ](https://github.com/JoryHogeveen/view-admin-as/wiki/FAQ)
+* [Module: Role Defaults](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Defaults)
 
 ## Documentation
 
