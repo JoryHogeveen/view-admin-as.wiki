@@ -1,5 +1,5 @@
 # Welcome to the View Admin As wiki!
-Last updated for version 1.8.1
+Last updated for version 1.8.2
 
 ## Getting started:
 
@@ -8,7 +8,7 @@ Last updated for version 1.8.1
 * [Module: Role Defaults](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Defaults)
 * [Module: Role Manager](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Manager)
 
-## Documentation
+## API Documentation
 
 * [Actions](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions)
 * [Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters)
