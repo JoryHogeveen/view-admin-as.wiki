@@ -24,7 +24,7 @@ And if even that doesn't work just add "?reset-view" in the address bar and you'
 
 Example: http://www.your.domain/wp-admin/?reset-view
 
-## 4. How does the Role Defaults module works?
+## 4. How does the Role Defaults module work?
 [Click here for the documentation!](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Defaults)
 
 ## 5. I can't find a user!
