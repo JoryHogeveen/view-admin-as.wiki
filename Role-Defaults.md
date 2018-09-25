@@ -23,16 +23,6 @@ Each role can have it's own default settings. These settings can then be applied
 To store ("record") these changes you need to go to a role view. After selecting a role to view as you'll notice an extra icon that appears on this plugin's top-bar.
 This means that all changes you make at that point to screen settings etc. will be stored as default settings into the selected role.
 
-## What data is stored for role defaults and how can this be changed
-
-Please see the [`view_admin_as_role_defaults_meta` filter](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters#view_admin_as_role_defaults_meta)!
-
-The meta manager (since 1.6.3) provides a UI to edit the meta keys.
-Please follow these guidelines:
-- `%%` stands for a wildcard which could be anything.
-- Avoid special characters. Spaces, quotes etc. are forbidden.
-- Default meta keys cannot be removed, only disabled.
-
 ## How to apply default settings to users
 
 Once you've created default settings for your roles you can apply them to your users. Either by selection or in bulk.
@@ -42,3 +32,13 @@ There are two standard options:
 
 It's also possible to automatically apply defaults to new users. Once this option is selected each new user to a site will automatically have the default settings of it's role applied.
 _Note: Since these settings are global, if you are in a multisite this only happens the **first time** a user is added to a blog._
+
+## What data is stored for role defaults and how can this be changed
+
+Please see the [`view_admin_as_role_defaults_meta` filter](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters#view_admin_as_role_defaults_meta)!
+
+The meta manager (since 1.6.3) provides a UI to edit the meta keys.
+Please follow these guidelines:
+- `%%` stands for a wildcard which could be anything.
+- Avoid special characters. Spaces, quotes etc. are forbidden.
+- Default meta keys cannot be removed, only disabled.
