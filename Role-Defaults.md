@@ -1,4 +1,4 @@
-This modules can be used to configure default user settings like:
+This module can be used to configure default user settings like:
 
 - Screen settings
 - Metabox locations
