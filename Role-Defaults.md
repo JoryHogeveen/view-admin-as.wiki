@@ -13,7 +13,7 @@ Each role can have it's own default settings. These settings can then be applied
 To store ("record") these changes you need to go to a role view. After selecting a role to view as you'll notice an extra icon that appears on this plugin's top-bar.
 This means that all changes you make at that point to screen settings etc. will be stored as default settings into the selected role.
 
-## What data is stored for role defaults and how can I change this?
+## What data is stored for role defaults and how can this be changed
 
 Please see the [`view_admin_as_role_defaults_meta` filter](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters#view_admin_as_role_defaults_meta)!
 
