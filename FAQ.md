@@ -24,14 +24,8 @@ And if even that doesn't work just add "?reset-view" in the address bar and you'
 
 Example: http://www.your.domain/wp-admin/?reset-view
 
-## 4. What data is stored for role defaults and how can I change this?
-Please see the [`view_admin_as_role_defaults_meta` filter](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters#view_admin_as_role_defaults_meta)!
-
-The meta manager (since 1.6.3) provides a UI to edit the meta keys.
-Please follow these guidelines:
-- `%%` stands for a wildcard which could be anything.
-- Avoid special characters. Spaces, quotes etc. are forbidden.
-- Default meta keys cannot be removed, only disabled.
+## 4. How does the Role Defaults module works?
+[Click here for the documentation!](https://github.com/JoryHogeveen/view-admin-as/wiki/Role-Defaults)
 
 ## 5. I can't find a user!
 Could it be that this user is an equal user to your's? Example: you are both Admins?
