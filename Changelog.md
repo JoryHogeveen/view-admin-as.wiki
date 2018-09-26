@@ -1,3 +1,14 @@
+## [1.8.2](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.2)
+
+*	**Enhancement/Fix:** Support AJAX search in the Role Defaults module. [#100](https://github.com/JoryHogeveen/view-admin-as/issues/100)
+*	**Enhancement:** Add support for `X-Redirect-By` header since WordPress 5.0. [#42313](https://core.trac.wordpress.org/ticket/42313)
+*	**Enhancement:** Improve uninstall script.
+*	**Enhancement:** Use latest WPCS v1.1 update and fix code standard notices.
+*	**UI:** Change the default top level node text to "View As" (same as Facebook uses).
+*	**Updated:** Screenshots
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/98)
+
 ## [1.8.1](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.1)
 
 *	**Feature:** Support searching users by multiple user columns like email, url, etc. [#95](https://github.com/JoryHogeveen/view-admin-as/issues/95)
