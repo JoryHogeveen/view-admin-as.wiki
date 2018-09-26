@@ -32,7 +32,7 @@ There are two standard options:
 - **"Apply defaults to users"** lets you select a user (related to a role) and apply the default settings for that role to the user. Note that if a user has multiple roles it will show in on this location multiple times (one time for each role).
 - **"Apply defaults to users by role"** can be used to bulk apply default settings to **all** users of a role.
 
-It's also possible to automatically apply defaults to new users. Once this option is selected each new user to a site will automatically have the default settings of it's role applied.
+It's also possible to automatically apply defaults to new users. Once this option is selected each new user to a site will automatically have the default settings of it's role applied.  
 _Note: Since these settings are global, if you are in a multisite this only happens the **first time** a user is added to a blog._
 
 ## What data is stored for role defaults and how can this be changed
