@@ -1,3 +1,11 @@
+## [1.8.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.3)
+
+*	**Compatibility:** Users always have the exists capability. [Go to issue](https://wordpress.org/support/topic/compatibility-with-view-admin-as-2/)
+*	**Compatibility:** WordPress 4.9.6 privacy capabilities.
+*	**API:** Added several API methods & enhancements.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/102)
+
 ## [1.8.2](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.2)
 
 *	**Enhancement/Fix:** Support AJAX search in the Role Defaults module. [#100](https://github.com/JoryHogeveen/view-admin-as/issues/100)
