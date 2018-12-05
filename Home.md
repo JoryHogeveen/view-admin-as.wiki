@@ -1,5 +1,5 @@
 # Welcome to the View Admin As wiki!
-Last updated for version 1.8.2
+Last updated for version 1.8.3
 
 ## Getting started:
 
