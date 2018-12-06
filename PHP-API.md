@@ -3,17 +3,17 @@ All API methods are within the `VAA_API` class.
 ***
 
 - [`VAA_API::user_has_full_access()`](#user_has_full_access)
-- [`VAA_API::is_super_admin`](#is_super_admin)
-- [`VAA_API::is_superior_admin`](#is_superior_admin)
-- [`VAA_API::get_superior_admins`](#get_superior_admins)
-- [`VAA_API::get_current_view`](#get_current_view)
-- [`VAA_API::is_current_view`](#is_current_view)
-- [`VAA_API::current_view_can`](#current_view_can)
-- [`VAA_API::is_user_modified`](#is_user_modified)
-- [`VAA_API::update_view`](#update_view)
-- [`VAA_API::get_vaa_action_link`](#get_vaa_action_link)
-- [`VAA_API::get_reset_link`](#get_reset_link)
-- [`VAA_API::remove_reset_link`](#remove_reset_link)
+- [`VAA_API::is_super_admi()n`](#is_super_admin)
+- [`VAA_API::is_superior_admin()`](#is_superior_admin)
+- [`VAA_API::get_superior_admins()`](#get_superior_admins)
+- [`VAA_API::get_current_view()`](#get_current_view)
+- [`VAA_API::is_current_view()`](#is_current_view)
+- [`VAA_API::current_view_can()`](#current_view_can)
+- [`VAA_API::is_user_modified()`](#is_user_modified)
+- [`VAA_API::update_view()`](#update_view)
+- [`VAA_API::get_vaa_action_link()`](#get_vaa_action_link)
+- [`VAA_API::get_reset_link()`](#get_reset_link)
+- [`VAA_API::remove_reset_link()`](#remove_reset_link)
 
 ***
 
