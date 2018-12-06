@@ -12,6 +12,7 @@ Last updated for version 1.8.3
 
 * [Actions](https://github.com/JoryHogeveen/view-admin-as/wiki/Actions)
 * [Filters](https://github.com/JoryHogeveen/view-admin-as/wiki/Filters)
+* [PHP API](https://github.com/JoryHogeveen/view-admin-as/wiki/PHP-API)
 * [Custom capabilities](https://github.com/JoryHogeveen/view-admin-as/wiki/Custom-capabilities)
 
 ## General info
