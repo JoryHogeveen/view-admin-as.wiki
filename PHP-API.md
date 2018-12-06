@@ -2,6 +2,21 @@ All API methods are within the `VAA_API` class.
 
 ***
 
+- [`VAA_API::user_has_full_access()`](#user_has_full_access)
+- [`VAA_API::is_super_admin`](#is_super_admin)
+- [`VAA_API::is_superior_admin`](#is_superior_admin)
+- [`VAA_API::get_superior_admins`](#get_superior_admins)
+- [`VAA_API::get_current_view`](#get_current_view)
+- [`VAA_API::is_current_view`](#is_current_view)
+- [`VAA_API::current_view_can`](#current_view_can)
+- [`VAA_API::is_user_modified`](#is_user_modified)
+- [`VAA_API::update_view`](#update_view)
+- [`VAA_API::get_vaa_action_link`](#get_vaa_action_link)
+- [`VAA_API::get_reset_link`](#get_reset_link)
+- [`VAA_API::remove_reset_link`](#remove_reset_link)
+
+***
+
 ## user_has_full_access
 **Method:** `VAA_API::user_has_full_access( $user )`  
 **Since: 1.8.0**  
@@ -15,8 +30,8 @@ Check if a user has full access to this plugin.
 
 ## is_super_admin
 **Method:** `VAA_API::is_super_admin( $user = null )`  
-**since: 1.6.3**  
-**since: 1.8.0**  Check full access.  
+**Since: 1.6.3**  
+**Since: 1.8.0**  Check full access.  
 Check if the user is a super admin.  
 This check is more strict for single installations since it checks VAA_API::user_has_full_access.  
 It will validate the original user while in a view and no parameter is passed.
@@ -29,9 +44,9 @@ It will validate the original user while in a view and no parameter is passed.
 
 ## is_superior_admin
 **Method:** `VAA_API::is_superior_admin( $user )`  
-**since: 1.6.0**  
-**since: 1.6.3**  Improve is_super_admin() check  
-**since: 1.8.0**  Enhance code to reflect VAA_API::is_super_admin() changes.  
+**Since: 1.6.0**  
+**Since: 1.6.3**  Improve is_super_admin() check  
+**Since: 1.8.0**  Enhance code to reflect VAA_API::is_super_admin() changes.  
 Check if the user is a superior admin.  
 It will validate the original user while in a view and no parameter is passed.  
 ```
