@@ -17,3 +17,5 @@ While most management features are under the module submenu, to create new roles
 
 Once you've selected a role to edit you'll see that the capability selection in the list below updates to that role.  
 After that you can select/deselect capabilities you want to add or remove from that role or you can add a new capability if it doesn't exist in the list. (If you add a new capability it will be automatically selected.)
+
+**Hit "save role" after you are done.** (The Apply button at the top only applies the capabilities as a view!)
