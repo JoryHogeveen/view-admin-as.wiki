@@ -7,9 +7,10 @@ All API methods are within the `VAA_API` class.
 - [`VAA_API::is_superior_admin()`](#is_superior_admin)
 - [`VAA_API::get_superior_admins()`](#get_superior_admins)
 - [`VAA_API::get_current_view()`](#get_current_view)
+- [`VAA_API::is_view_active()`](#is_view_active)
 - [`VAA_API::is_current_view()`](#is_current_view)
-- [`VAA_API::current_view_can()`](#current_view_can)
 - [`VAA_API::is_user_modified()`](#is_user_modified)
+- [`VAA_API::current_view_can()`](#current_view_can)
 - [`VAA_API::update_view()`](#update_view)
 - [`VAA_API::get_vaa_action_link()`](#get_vaa_action_link)
 - [`VAA_API::get_reset_link()`](#get_reset_link)
@@ -77,6 +78,17 @@ Get the current active view. Returns `null` if no view (type) is active.
 
 ***
 
+## is_view_active
+**Method:** `VAA_API::is_view_active( $type = null )`  
+**Since: 1.8.4**  
+Is the current user in an active view.   
+```
+@param   bool   $type  (optional) Check for a single view type.
+@return  bool
+```
+
+***
+
 ## is_current_view
 **Method:** `VAA_API::is_current_view( $data, $type = null )`  
 **Since: 1.7.1**  
@@ -92,6 +104,17 @@ Check if the provided data is the same as the current view.
 
 ***
 
+## is_user_modified
+**Method:** `VAA_API::is_user_modified()`  
+**Since: 1.7.2**  
+Is the current user modified?  
+Returns true if the currently active user's capabilities or roles are changed by the selected view.  
+```
+@return  bool
+```
+
+***
+
 ## current_view_can
 **Method:** `VAA_API::current_view_can( $cap, $caps = array() )`  
 **Since: 1.7.2**  
@@ -100,17 +123,6 @@ Similar function to current_user_can() but applies to the currently active view.
 @param   string  $cap   The capability.
 @param   array   $caps  (optional) Capabilities to compare to.
                         Defaults to the selected caps for the current view.
-@return  bool
-```
-
-***
-
-## is_user_modified
-**Method:** `VAA_API::is_user_modified()`  
-**Since: 1.7.2**  
-Is the current user modified?  
-Returns true if the currently active user's capabilities or roles are changed by the selected view.  
-```
 @return  bool
 ```
 
