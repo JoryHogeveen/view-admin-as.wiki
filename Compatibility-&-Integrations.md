@@ -3,7 +3,7 @@ This plugin will work with most other plugins but these are tested:
 - [Advanced Access Manager](#advanced-access-manager) *(Pro version not verified)*
 - bbPress
 - BuddyPress
-- Dark Mode
+- [Dark Mode](#dark-mode)
 - [Genesis Framework](#genesis-framework) *(and probably other theme frameworks)*
 - [Gravity Forms](#gravity-forms)
 - [Groups 2.1+](#groups)
@@ -24,8 +24,7 @@ https://wordpress.org/plugins/advanced-access-manager/
 **since 1.8.4**  
 
 ## Dark Mode
-https://wordpress.org/plugins/advanced-access-manager/  
-_Note: Pro version not verified_  
+https://wordpress.org/plugins/dark-mode/  
 **since 1.6.3**  
 Added dark mode CSS  
 
