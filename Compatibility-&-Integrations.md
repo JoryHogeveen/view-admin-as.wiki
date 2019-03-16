@@ -21,11 +21,11 @@ This plugin will work with most other plugins but these are tested:
 
 ## Advanced Access Manager
 https://wordpress.org/plugins/advanced-access-manager/  
-**since 1.8.4**  
+**since 1.6.3**  
 
 ## Dark Mode
 https://wordpress.org/plugins/dark-mode/  
-**since 1.6.3**  
+**since 1.8.4**  
 Added dark mode CSS  
 
 ## Genesis Framework
