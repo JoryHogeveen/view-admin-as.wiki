@@ -13,7 +13,7 @@ _Note: Changes made with the Role Manager are permanent!_
 
 ## How to modify your roles
 
-While most management features are under the module submenu, to create new roles or change the role capabilities you need to go to the Capabilities view submenu. Within that submenu you'll see an extra item for this module.
+While most management features are under the module submenu, to create new roles or change the role capabilities you need to go to the Capabilities view submenu. Within that submenu you'll see an extra item for this module which you can open by clicking on it.
 
 Once you've selected a role to edit you'll see that the capability selection in the list below updates to that role.  
 After that you can select/deselect capabilities you want to add or remove from that role or you can add a new capability if it doesn't exist in the list. (If you add a new capability it will be automatically selected.)
