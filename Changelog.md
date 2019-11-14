@@ -1,3 +1,22 @@
+## [1.8.5](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.5)
+
+*	**Compatibility:** CSS compatibility for WP 5.3
+*	**Compatibility:** Roles are now translated in all cases since WP 5.2.
+*	**Enhancement:** JS performance.
+*	**Enhancement:** Enhance AJAX checks.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/107)
+
+## [1.8.4](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.4)
+
+*	**Enhancement:** Role Manager: Reload when in a user view and the user's role has been modified. [#105](https://github.com/JoryHogeveen/view-admin-as/issues/105)
+*	**Compatibility:** WordPress 5.2 admin bar arrow icon update. [WP Core #37513](https://core.trac.wordpress.org/ticket/37513)
+*	**Compatibility:** [Dark Mode](https://nl.wordpress.org/plugins/dark-mode/) ([Github](https://github.com/danieltj27/Dark-Mode))
+*	**Fix:** Role Defaults: Only return screen setting overwrite if found. [#104](https://github.com/JoryHogeveen/view-admin-as/issues/104) 
+*	**API:** Added API method `is_view_active()`. ([Documentation](https://github.com/JoryHogeveen/view-admin-as/wiki/PHP-API#is_view_active))
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/106)
+
 ## [1.8.3](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.3)
 
 *	**Compatibility:** Users always have the exists capability. [Go to issue](https://wordpress.org/support/topic/compatibility-with-view-admin-as-2/)
