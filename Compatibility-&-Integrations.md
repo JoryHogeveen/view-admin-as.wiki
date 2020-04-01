@@ -36,7 +36,7 @@ http://my.studiopress.com/themes/genesis/
 Changed `init` hook to `plugins_loaded` for theme support  
 
 ## Google Site Kit
-https://wordpress.org/plugins/google-site-kit/
+https://wordpress.org/plugins/google-site-kit/  
 **since 1.8.6**  
 - [x] capability list
 
