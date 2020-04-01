@@ -5,6 +5,7 @@ This plugin will work with most other plugins but these are tested:
 - BuddyPress
 - [Dark Mode](#dark-mode)
 - [Genesis Framework](#genesis-framework) *(and probably other theme frameworks)*
+- Google Site Kit
 - [Gravity Forms](#gravity-forms)
 - [Groups 2.1+](#groups)
 - [Pods Framework 2.0+](#pods-framework-20)
