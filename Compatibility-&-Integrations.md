@@ -5,7 +5,7 @@ This plugin will work with most other plugins but these are tested:
 - BuddyPress
 - [Dark Mode](#dark-mode)
 - [Genesis Framework](#genesis-framework) *(and probably other theme frameworks)*
-- Google Site Kit
+- [Google Site Kit](#google-site-kit)
 - [Gravity Forms](#gravity-forms)
 - [Groups 2.1+](#groups)
 - [Pods Framework 2.0+](#pods-framework-20)
@@ -34,6 +34,11 @@ http://my.studiopress.com/themes/genesis/
 *(and probably other theme frameworks)*  
 **since 1.3.3**  
 Changed `init` hook to `plugins_loaded` for theme support  
+
+## Google Site Kit
+https://wordpress.org/plugins/google-site-kit/
+**since 1.8.6**  
+- [x] capability list
 
 ## Gravity Forms
 http://www.gravityforms.com/  
