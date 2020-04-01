@@ -1,3 +1,12 @@
+## [1.8.6](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.6)
+
+*	**Compatibility:** WordPress 5.4 `apply_shortcodes()` function. [#111](https://github.com/JoryHogeveen/view-admin-as/issues/111)
+*	**Compatibility:** Add Google Site Kit capabilities. [#110](https://github.com/JoryHogeveen/view-admin-as/issues/110)
+*	**Compatibility:** User Role Editor capability filter format. [#112](https://github.com/JoryHogeveen/view-admin-as/issues/112)
+*	**Enhancement:** Always show `force-ajax-users` setting to optionally prevent query.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/113)
+
 ## [1.8.5](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.5)
 
 *	**Compatibility:** CSS compatibility for WP 5.3
