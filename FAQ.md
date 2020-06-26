@@ -18,8 +18,8 @@ Note: When you select/deselect capabilities while you've filtered them only the 
 When you disable a capability that prevents you from viewing a screen, you can reset the view, see next item.
 
 ## 3. I can't switch back!
-When a view is selected there is a reset button available on the dropdown.
-If you get a 403 page of WordPress you can return with the link that this plugin will add to those pages.
+When a view is selected there is a reset button available on the dropdown menu of this plugin.  
+If you get a 403 page of WordPress you can return with the link that this plugin will add to those pages.  
 And if even that doesn't work just add "?reset-view" in the address bar and you're good to go! This will work on all pages as long as you are logged in.
 
 Example: http://www.your.domain/wp-admin/?reset-view
