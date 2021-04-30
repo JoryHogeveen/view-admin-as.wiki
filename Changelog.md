@@ -1,3 +1,16 @@
+## [1.8.7](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.7)
+
+*	**Enhancement:** Added hooks `vaa_view_admin_as_reset_all_views`, `vaa_view_admin_as_cleanup_views`, `vaa_view_admin_as_reset_view`, `vaa_view_admin_as_update_view`.
+*	**Enhancement/Compatibility:** Fix compatibility issue with MetaSlider block preview (JSON/AJAX requests) [#117](https://github.com/JoryHogeveen/view-admin-as/issues/117)
+*	**Compatibility:** Fixed issues with capability filters overwriting available capabilities.
+*	**Compatibility:** Remove redundant canonical tag. [#119](https://github.com/JoryHogeveen/view-admin-as/issues/119)
+*	**Compatibility:** WordPress 5.7 UI.
+*	**Fixed:** Missing textdomain parameter.
+*	**Refactor:** Added action logs.
+*	**Refactor:** Enhance view type classes.
+
+Detailed info: [PR on GitHub](https://github.com/JoryHogeveen/view-admin-as/pull/118)
+
 ## [1.8.6](https://github.com/JoryHogeveen/view-admin-as/releases/tag/1.8.6)
 
 *	**Compatibility:** WordPress 5.4 `apply_shortcodes()` function. [#111](https://github.com/JoryHogeveen/view-admin-as/issues/111)
