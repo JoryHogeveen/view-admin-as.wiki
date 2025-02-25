@@ -63,6 +63,17 @@ Fired after main changes to the current/selected user is finished, hook used for
 
 ***
 
+### `vaa_view_admin_as_update_view`  
+**Since: 1.8.7**  
+Fires after a view has been updated for a user.
+```
+@param  WP_User  $user        The modified user object.
+@param  array    $view_data   The raw view data.
+@param  string   $session     The current user string.
+```
+
+***
+
 ### `vaa_view_admin_as_init`
 **Since: 1.5**  
 Runs after the main class is initialized and run. This action is only fired when the user is validated and has access to the plugin. It should be used by any functionality that requires user access validation.
